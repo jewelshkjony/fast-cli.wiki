@@ -10,7 +10,7 @@ In addition, Fast features an elegant interactive CLI that guides you through th
 - [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-shell)
 
 ## Getting Started with Your First Fast Project
-After installing Fast on your system, open a terminal, navigate to the directory where you want to create your extension, and run fast create <extension_name>. Simply follow the prompts, and voilà, your brand-new Fast project is ready to go! 🎉 
+After installing Fast on your system, open a terminal, navigate to the directory where you want to create your extension, and run `fast create <extension_name>`. Simply follow the prompts, and voilà, your brand-new Fast project is ready to go! 🎉 
 
 Next, navigate to the newly created directory by running cd <extension_name>, then execute fast build. Once the build process finishes, your extension will be available in the out directory. Congratulations! You've just built your first Fast extension. For more details about the build command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Build%E2%80%90Command) Wiki.
 
