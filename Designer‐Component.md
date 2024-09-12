@@ -9,4 +9,4 @@ Here is the example of the `@DesignerComponent` annotation:
 )
 ````
 
-The `version` and the `iconName` attributes are mandatory to declare, others are optional. And the `@DesignerComponent` should be present at the extension components classes. Fast supports multi-component. Only this @annotation is required.
+The `version` and the `iconName` attributes are mandatory to declare, others are optional. And the `@DesignerComponent` should be present at the extension components classes. Fast supports multi-component. The icon should be present in the `assets` directory.
