@@ -4,8 +4,8 @@ With Fast v1.0.0, extension developers enjoy first-class Kotlin language support
   * Integrate Kotlin seamlessly into your existing extensions
 
 ## Table of contents
-* [Enabling Kotlin in extensions](https://github.com/jewelshkjony/fast-cli/wiki/Kotlin-Language#enabling-kotlin-in-extensions)
-* [Frequently asked questions](https://github.com/jewelshkjony/fast-cli/wiki/Kotlin-Language#frequently-asked-questions)
+* [Enabling Kotlin in extensions](https://github.com/jewelshkjony/fast-cli/wiki/Kotlin%E2%80%90Language#enabling-kotlin-in-extensions)
+* [Frequently asked questions](https://github.com/jewelshkjony/fast-cli/wiki/Kotlin%E2%80%90Language#frequently-asked-questions)
 
 ## Enabling Kotlin in extensions
 1. In your extension's metadata file (`fast.yml`), add the following:
