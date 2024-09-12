@@ -1,6 +1,6 @@
 Fast is a new build tool designed for creating MIT App Inventor 2 extensions. It focuses on improving the developer experience and reducing the boilerplate code needed for extension development.
 
-With Fast, you no longer need to use annotations expect (`@DesignerComponent`) to define your extension's metadata and Android manifest tags.
+With Fast, you no longer need to use annotations except the (`@DesignerComponent`) to define your extension's metadata and Android manifest tags.
 
 In addition, Fast features an elegant interactive CLI that guides you through the entire process, from scaffolding to producing optimized, production-ready builds for your extension.
 
