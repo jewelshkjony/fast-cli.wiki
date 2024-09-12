@@ -18,7 +18,7 @@ Next, navigate to the newly created directory by running cd <extension_name>, th
 If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations at all. In fact, there isn’t a single annotation within the file. So, where did they all go?l these annotations go?
 
 ## The Metadata File (`fast.yml`)
-Instead of traditional build configurations and minimum Android SDK requirements, Fast uses a metadata file called fast.yml. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Metadata File] Wiki.
+Instead of traditional build configurations and minimum Android SDK requirements, Fast uses a metadata file called fast.yml. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Metadata File](https://github.com/jewelshkjony/fast-cli/wiki/Android%E2%80%90Manifest%E2%80%90File) Wiki.
 
 > ### Note
 > Dependencies and assets specified in fast.yml must be placed in the ./deps and ./assets directories, respectively.
