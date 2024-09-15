@@ -8,6 +8,7 @@ In addition, Fast features an elegant interactive CLI that guides you through th
 ## Installation
 - [Using PowerShell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-powershell-windows-only)
 - [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-shell)
+- [Android Termux](https://github.com/buxipro/fast-in-termux)
 
 ## Getting Started with Your First Fast Project
 After installing Fast on your system, open a terminal, navigate to the directory where you want to create your extension, and run `fast create <extension_name>`. Simply follow the prompts, and voilà, your brand-new Fast project is ready to go! 🎉 
