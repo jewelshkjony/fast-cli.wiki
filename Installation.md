@@ -1,4 +1,4 @@
-## Prerequisites
+## ⚠️ Prerequisites
 To start building AI2 extensions with FAST, ensure that [JDK](https://www.openlogic.com/openjdk-downloads) is installed on your system (JDK 8 or 11 is recommended).<br>
 To verify the correct JDK version, run `java -version` in your preferred terminal. The output should look something like this:
 
@@ -48,4 +48,13 @@ fast() {
 8. You're done.<br>
 Now open the terminal and write `fast -v` to check the installed version.
 
-## Fast Tree
+## 🧾 Fast Tree
+```
+Fast
+  ┣━ lib      1️⃣
+  ┣━ fast.bat 2️⃣
+  ┣━ fast.jar 3️⃣
+  ┗━ icon.png 4️⃣
+```
+
+## ⁉️ Explanation
