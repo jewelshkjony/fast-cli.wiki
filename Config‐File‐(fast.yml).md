@@ -1,0 +1,25 @@
+The config file, `fast.yml`, replaces MIT App Inventor 2 annotations such as `UsesLibraries` and `UsesAssets`. Written in YAML format, it defines your extension's configuration, including its dependencies, and required assets with additional build configuration.
+
+## Supported Fields
+
+Field Name | Required? | Default | Description
+---|---|---|---
+author | ✅ | FAST | The name of the extension developer
+min_sdk | ✅ | 7 | Define the minimum Android SDK level your extension supports.
+proguard | ❌ | true | If enabled, extension will be optimized using ProGuard.
+R8 | ❌ | true | If enabled, extension will be optimized using R8.
+kotlin | ❌ | false | If enabled, Kotlin Standard Libraries will be included with the extension.
+kotlin_version | ❎ | 1.9.24 | Kotlin Compiler version (Required when `kotlin` is enabled)
+desugar_sources | ❌ | false | If enabled, you will be able to use Java 8 language features in your extension source code.
+desugar_deps | ❌ | false | Enable it, if any of your dependencies use Java 8 language features.
+desugar_dex | ❌ | false | If enabled, the D8 tool will generate desugared jar (classes.dex)
+repositories | ❌ | empty | Specify custom repos using their URL
+dependencies | ❌ | empty | Extension dependencies [JAR & AAR Should be present into deps directory]
+compile_time | ❌ | empty | Define compile-time dependencies only [Remote only]
+excludes | ❌ | empty | Define dependencies those are should be skipped during resolving. [Remote only]
+assets | ❌ | empty | Extension assets. [Should be present into assets directory]
+auto_version | ❌ | true| Enable to increment the version number of each component during build.
+deannonate | ❌ | true| Enable to remove @annotations from the extension.
+filter_mit_classes | ❌ | false | Enable to skip matching classes provided by AI2.
+mock_js | ❌ | empty | Mock JS for each Component. [Should be present into assets directory]. The file name should be like `ComponentName.mock.js`. {Upcoming feature}
+mock_css | ❌ | empty | Dedicated CSS for each mock. [Should be present into assets directory]. The file name should be like `ComponentName.mock.css`. {Upcoming feature}
