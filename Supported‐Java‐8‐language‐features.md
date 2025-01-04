@@ -1,6 +1,6 @@
-With **FAST** v1.0.0+, support for Java 8 language features is available.
+From **FAST** v1.0.0+, Java 8 language features are supported.
 
-## List of supported Java 8 features:
+## Supported Features
 * [Lambda expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
 * [Method references](https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html)
 * [Default and static interface methods](https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html)
