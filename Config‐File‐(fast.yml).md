@@ -12,7 +12,7 @@ kotlin | ❌ | false | If enabled, Kotlin Standard Libraries will be included wi
 kotlin_version | ❎ | 1.9.24 | Kotlin Compiler version (Required when `kotlin` is enabled)
 desugar_sources | ❌ | false | If enabled, you will be able to use Java 8 language features in your extension source code.
 desugar_deps | ❌ | false | Enable it, if any of your dependencies use Java 8 language features.
-desugar_dex | ❌ | false | If enabled, the D8 tool will generate desugared jar (classes.dex)
+desugar_dex | ❌ | true | If enabled, the D8 tool will generate desugared jar (classes.dex)
 repositories | ❌ | empty | Specify custom repos using their URL
 dependencies | ❌ | empty | Extension dependencies [JAR & AAR Should be present into deps directory]
 compile_time | ❌ | empty | Define compile-time dependencies only [Remote only]
