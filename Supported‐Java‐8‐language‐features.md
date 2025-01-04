@@ -1,4 +1,4 @@
-With Fast v1.0.0, support for Java 8 language features is now available.
+With **FAST** v1.0.0+, support for Java 8 language features is now available.
 
 Here’s a list of the Java 8 features currently supported in Fast:
 * [Lambda expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
