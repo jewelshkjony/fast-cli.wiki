@@ -1,36 +1,66 @@
-Fast is a new build tool designed for creating MIT App Inventor 2 extensions. It focuses on improving the developer experience and reducing the boilerplate code needed for extension development.
+🏃‍♂️ **FAST** is An Efficient Way to Build App Inventor Extensions For MIT App Inventor 2.<br>
+With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
-With Fast, you no longer need to use annotations except the (`@DesignerComponent`) to define your extension's metadata and Android manifest tags.
+## 🌟 Features
+- 🔥 Dynamic Kotlin Compiler.
+- 🔥 Integration of R8 Shrinker.
+- 🔥 Maven dependency resolver.
+- Support for `.aar` files as dependencies.
+- Java 8 support, including lambda expressions (`()->`).
+- Seamless support for Java and Kotlin languages.
+- Support for Multi-component in extension.
+- Integration of new red helper/drop-down blocks.
+- Up-to-date ProGuard library 7.6.1.
+- Generates a smaller size of extension.
+- `@annotations` less source codes.
+- All `@annotations` will be removed from built aix.
+- Optimizer to optimize aix size even no ProGuard.
+- Ability to declare manifest attributes in AndroidManifest.xml.
+- Code suggestions on VSCode, Eclipse, IntelliJ IDEA and Android Studio.
+- Filter Mit App Inventor provided classes to reduce the aix size.
+- Project migration to FAST from Rush, extension-template & MIT AI2 source based extension.
+- Jetifier to make Android Support libraries compatible with Androidx.
 
-In addition, Fast features an elegant interactive CLI that guides you through the entire process, from scaffolding to producing optimized, production-ready builds for your extension.
+## 🤝 Supported OS
+- Windows
+- Linux
+- MacOS
+- Android <small>(Termux)</small>
 
-# Getting started
-## Installation
+## 🔌 Installation
 - [Using PowerShell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-powershell-windows-only)
 - [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-shell)
 - [Android Termux](https://github.com/buxipro/fast-in-termux)
 
-## Getting Started with Your First Fast Project
-After installing Fast on your system, open a terminal, navigate to the directory where you want to create your extension, and run `fast create <extension_name>`. Simply follow the prompts, and voilà, your brand-new Fast project is ready to go! 🎉 
+## 📂 Creating a New Project
+1. Open or navigate terminal at where you want to create your extension project.
+2. Run `fast create <extension_name>` and simply follow the prompts.
+3. Your brand-new **FAST** project is ready to go! 🎉
 
-Next, navigate to the newly created directory by running cd <extension_name>, then execute fast build. Once the build process finishes, your extension will be available in the out directory. Congratulations! You've just built your first Fast extension. For more details about the build command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Build%E2%80%90Command) Wiki.
+## 📁 Building a FAST Project
+1. Open or navigate terminal at where your project is.
+2. Run `fast build`, once the build process finishes, your extension will be available in the out directory.
+3. Congratulations! You've just built your first **FAST** extension.<br>
+For more details about the `build` command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Build%E2%80%90Command) Wiki.
 
-## What Makes Fast Different?
-If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations at all. In fact, there isn’t a single annotation within the file. So, where did they all go?l these annotations go?
+## ❓ What Makes FAST Different?
+If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations except `@DesignerComponent`. Writing the `@DesignerComponent` annotation is mandatory to declare the component class. Is these way, you'll be able to use multi-component within a single extension.
 
-## The Metadata File (`fast.yml`)
-Instead of traditional build configurations and minimum Android SDK requirements, Fast uses a metadata file called fast.yml. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Metadata File](https://github.com/jewelshkjony/fast-cli/wiki/Metadata%E2%80%90File%E2%80%90(fast.yml)) Wiki.
-
-> ### Note
-> Dependencies and assets specified in fast.yml must be placed in the ./deps and ./assets directories, respectively.
-
-## `AndroidManifest.xml`
-Let’s face it—using Java annotations to define Android manifest elements can be a nightmare. If you’ve ever written large manifest tags with annotations, you know how tedious and error-prone it can be, even for a single tag.
-
-With Fast, there’s no need to worry. It provides built-in support for using an `AndroidManifest.xml` file directly. This file is automatically generated inside the `src` directory when you scaffold your extension using the `fast create` command. Say goodbye to cumbersome annotations!
+## 🗒️ The Config File (`fast.yml`)
+Instead of traditional build configurations and minimum Android SDK requirements, **FAST** uses a config file called `fast.yml`. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Config File](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) Wiki.
 
 > ### Note
-> Due to restrictions in App Inventor's extension system, not all manifest tags are supported. For a detailed list of allowed tags, refer to the [Android Manifest File](https://github.com/jewelshkjony/fast-cli/wiki/Android%E2%80%90Manifest%E2%80%90File) Wiki.
+> Dependencies and assets specified in `fast.yml` must be placed in the `deps` and `assets` directories, respectively.
 
-## Code Optimization and Obfuscation
-When building your extension with the (`-r`) flag, Fast obfuscates, shrinks, and optimizes your Java code using ProGuard. You can customize the default behavior by modifying the ProGuard rules file (proguard-rules.pro), located in the `src` directory.
+## 🈸 AndroidManifest.xml
+Writing Java @annotations to define Android manifest elements is very painful.<br>
+With **FAST**, there’s no need to worry. It provides built-in support for using an `AndroidManifest.xml` file directly. This file is automatically generated inside the `src` directory when you create your extension using the `fast create` command.
+
+> ### Note
+> Due to restrictions in MIT App Inventor's extension system, not all manifest tags are supported. For a detailed list of allowed tags, refer to the [Android Manifest File](https://github.com/jewelshkjony/fast-cli/wiki/Android%E2%80%90Manifest%E2%80%90File) Wiki.
+
+## 🥷 Code Optimization and Obfuscation
+When building your extension with the (`-r`) argument, **FAST** obfuscates, shrinks, and optimizes your Java code using **ProGuard**. You can customize the default behavior by modifying the **ProGuard** rules file (`proguard-rules.pro`), located in the `src` directory.
+
+## 🔪 Uses of R8 Shrinker
+If you want to use the **R8** shrinker tool instead of **ProGuard** so pass `-s` as an argument instead of `-r`.
