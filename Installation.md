@@ -64,13 +64,13 @@ Fast          1️⃣
 2. **`lib` directory**
    * This directory contains all the required libraries and tools.
 
-3. **`fast.bat` file**
+3. **`fast.bat`**
    * This file will be used to call the `fast.jar` globally.
    * This file is only required for Windows user.
 
-4. **`fast.jar` file**
+4. **`fast.jar`**
    * This is the main executable of **FAST-CLI**.
 
-5. **`icon.png` file**
+5. **`icon.png`**
    * This is the default icon.
    * It'll be used on creating a new extension project.
