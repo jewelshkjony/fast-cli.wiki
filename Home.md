@@ -44,7 +44,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 For more details about the `build` command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Build%E2%80%90Command) Wiki.
 
 ## ❓ What Makes FAST Different?
-If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations except `@DesignerComponent`. Writing the `@DesignerComponent` annotation is mandatory to declare the component class. Is these way, you'll be able to use multi-component within a single extension.
+If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations except `@DesignerComponent`. Writing the `@DesignerComponent` annotation is mandatory to declare the component class. In this way, you'll be able to use multi-component within a single extension.
 
 ## 🗒️ The Config File (`fast.yml`)
 Instead of traditional build configurations and minimum Android SDK requirements, **FAST** uses a config file called `fast.yml`. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Config File](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) Wiki.
@@ -64,3 +64,9 @@ When building your extension with the (`-r`) argument, **FAST** obfuscates, shri
 
 ## 🔪 Uses of R8 Shrinker
 If you want to use the **R8** shrinker tool instead of **ProGuard** so pass `-s` as an argument instead of `-r`.
+
+## 🔃 Project Synchronization
+You need to run `fast sync` command to synchronize your project.<br>
+* Why/when Sync is Required?<br>
+Answer: When you modify, add or removed libraries from `dependencies`, `compile_time` or `excludes` you need to sync your project.<br>
+Also when you make changes in `kotlin` or `kotlin_version` you need to sync your project.
