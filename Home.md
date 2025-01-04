@@ -68,5 +68,4 @@ If you want to use the **R8** shrinker tool instead of **ProGuard** so pass `-s`
 ## 🔃 Project Synchronization
 You need to run `fast sync` command to synchronize your project.<br>
 * Why/when Sync is Required?<br>
-Answer: When you modify, add or removed libraries from `dependencies`, `compile_time` or `excludes` you need to sync your project.<br>
-Also when you make changes in `kotlin` or `kotlin_version` you need to sync your project.
+Answer: When you modify, add or removed libraries from `dependencies`, `compile_time` or `excludes` you need to sync your project. Also when you make changes in `kotlin` or `kotlin_version` you need to sync your project.
