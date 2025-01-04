@@ -1,19 +1,51 @@
 ## Prerequisites
-To start building AI2 extensions with Fast, ensure that **Java JDK version 8** is installed on your system. To verify the correct JDK version, run `java -version` in your preferred terminal. The output should look something like this:
-```.sh
-  java version "1.8.0_391"
+To start building AI2 extensions with FAST, ensure that [JDK](https://www.openlogic.com/openjdk-downloads) is installed on your system (JDK 8 or 11 is recommended).<br>
+To verify the correct JDK version, run `java -version` in your preferred terminal. The output should look something like this:
+
+```sh
+java version "1.8.0_391
 ```
 
-To install Fast on your system, execute the following commands in the appropriate shell.
+To install FAST on your system, execute the following commands in the appropriate shell.
 
-### Using PowerShell <small>(Windows only)</small>
-   ```ps1
-   iwr https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.ps1 -useb | iex
-   ```
+### 🖥️ Windows (PowerShell)
 
-With PowerShell, the script automatically updates the `PATH` environment variable for you.
+```ps1
+iwr https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/win.ps1 -useb | iex
+```
 
-### Using Shell
-   ```sh
-   curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
-   ```
+### 💻 Linux, MacOS & Android Termux
+
+```sh
+curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
+```
+
+### ⚙️🖥️ Manual Setup for Windows
+1. Download the `fast.zip` [from here](https://github.com/jewelshkjony/fast-cli/releases/latest).
+2. Create a new folder by name `Fast`.
+3. Unzip the `fast.zip` to the newly created `Fast` folder.
+4. Copy the absolute path of the `Fast` folder.
+5. Create FAST_HOME environment variable with the copied value (Optional).
+6. Set the copied value to path. (mandatory)
+7. You're done.<br>
+Now open the terminal and write `fast -v` to check the installed version.
+
+### ⚙️💻 Manual Setup for Linux, MacOS, Android Termux
+1. Download the `fast.zip` [from here](https://github.com/jewelshkjony/fast-cli/releases/latest).
+2. Create a new folder by name `Fast`.
+3. Unzip the `fast.zip` to the newly created `Fast` folder.
+4. Delete the fast.bat file. (This file is only for Windows)
+5. Copy the absolute path of the `Fast` folder.
+6. Edit the `.bashrc` or `.zshrc` and add below lines:
+```.sh
+export FAST_HOME="<absolute path of the Fast folder>"
+
+fast() {
+    java -jar "$FAST_HOME/fast.jar" "$@"
+}
+```
+7. Save it.
+8. You're done.<br>
+Now open the terminal and write `fast -v` to check the installed version.
+
+## Fast Tree
