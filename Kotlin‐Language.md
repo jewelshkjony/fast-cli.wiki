@@ -1,4 +1,4 @@
-With **FAST** v1.0.0+, extension developers enjoy first-class Kotlin language support! You can:
+With **FAST** v2.0.0+, extension developers enjoy first-class Kotlin language support! You can:
   * Write your extensions in pure, idiomatic Kotlin
   * Use Kotlin libraries in new or existing extensions
   * Integrate Kotlin seamlessly into your existing extensions
