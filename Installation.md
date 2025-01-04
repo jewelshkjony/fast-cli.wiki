@@ -50,11 +50,27 @@ Now open the terminal and write `fast -v` to check the installed version.
 
 ## 🧾 Fast Tree
 ```
-Fast
-  ┣━ lib      1️⃣
-  ┣━ fast.bat 2️⃣
-  ┣━ fast.jar 3️⃣
-  ┗━ icon.png 4️⃣
+Fast          1️⃣
+  ┣━ lib      2️⃣
+  ┣━ fast.bat 3️⃣
+  ┣━ fast.jar 4️⃣
+  ┗━ icon.png 5️⃣
 ```
 
 ## ⁉️ Explanation
+1. **`Fast` directory**  
+   * This is where you install the FAST. Absolute path of this directory will be used as `FAST_HOME`.
+
+2. **`lib` directory**
+   * This directory contains all the required libraries and tools.
+
+3. **`fast.bat` file**
+   * This file will be used to call the `fast.jar` globally.
+   * This file is only required for Windows user.
+
+4. **`fast.jar` file**
+   * This is the main executable of **FAST-CLI**.
+
+5. **`icon.png` file**
+   * This is the default icon.
+   * It'll be used on creating a new extension project.
