@@ -1,3 +1,5 @@
+## Project Tree
+
 ```
 <extension-name>
   ┣━ .fast
@@ -20,6 +22,8 @@
   ┣━ fast.yml  6️⃣
   ┗━ README.md
 ```
+
+## Explanation
 
 1. **`assets` directory**  
    * This is where you store all your extension's assets.
