@@ -15,6 +15,8 @@ This is the recommended way to upgrade FAST to the latest version.
 4. Now It will download the selected latest version. Wait while it downloads.
 5. You're done ✅️
 
+> ⚠️ If you want to force clean install, pass `-f` as an argument. E.g. `fast upgrade -f`
+
 ### Upgrade by Scripts
 If you want to do a clean install please follow this [wiki](https://github.com/jewelshkjony/fast-cli/wiki/Installation).
 
