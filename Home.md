@@ -60,10 +60,18 @@ With **FAST**, there’s no need to worry. It provides built-in support for usin
 > Due to restrictions in MIT App Inventor's extension system, not all manifest tags are supported. For a detailed list of allowed tags, refer to the [Android Manifest File](https://github.com/jewelshkjony/fast-cli/wiki/Android%E2%80%90Manifest%E2%80%90File) Wiki.
 
 ## 🥷 Code Optimization and Obfuscation
-When building your extension with the (`-r`) argument, **FAST** obfuscates, shrinks, and optimizes your Java code using **ProGuard**. You can customize the default behavior by modifying the **ProGuard** rules file (`proguard-rules.pro`), located in the `src` directory.
+When building your extension with the (`-r`) argument, **FAST** obfuscates, shrinks, and optimizes your Java code using **ProGuard**. You can customize the default behavior by modifying the **ProGuard** rules file (`proguard-rules.pro`), located in the `src` directory. Make sure that the **ProGuard** is enabled in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)).
+
+```yaml
+proguard: true
+```
 
 ## 🔪 Uses of R8 Shrinker
-If you want to use the **R8** shrinker tool instead of **ProGuard** so pass `-s` as an argument instead of `-r`.
+If you want to use the **R8** shrinker tool instead of **ProGuard** so pass `-s` as an argument instead of `-r`. Make sure that the **R8** is enabled in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)).
+
+```yaml
+R8: true
+```
 
 ## 🔃 Project Synchronization
 To synchronize your project, execute the `fast sync` command. This will download any necessary or missing dependencies and integrate them into your project.
