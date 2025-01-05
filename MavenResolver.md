@@ -38,6 +38,8 @@ compile_time:
 - androidx.browser:browser:1.0.0
 ```
 
+* ⚠️ You should perform `fast sync`.
+
 ### 🚫 Exclusion
 Define dependencies those are should be skipped during resolving. See example below:
 
@@ -45,3 +47,5 @@ Define dependencies those are should be skipped during resolving. See example be
 excludes:
 - androidx.tracing:tracing:1.0.0
 ```
+
+* ⚠️ You should perform `fast sync`.
