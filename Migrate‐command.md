@@ -1,12 +1,15 @@
-The `migrate` command allows you to transition your old extensions (Rush or extension-template) projects to Fast. Regardless of the size of your extension, the migration will be completed in just a few seconds.
+The `migrate` command allows you to convert your old extensions (Rush, extension-template or App Inventor source based) project to FAST. Regardless of the size of your extension, the migration will be completed in just a few seconds.
 
-## How to Migrate
-To migrate your extension built with Rush or extension-template, follow these steps:
-* [Install Fast](https://github.com/jewelshkjony/fast-cli/wiki/Installation).
-* Open your terminal and navigate (`cd`) to the directory where you want to create the migrated project.
-* Run `fast migrate rush <rush.yml>` or `fast migrate ai2 <packageName> <build.xml>`.
-* If the migration fails, there may be errors in your extension's source file. Fix them and re-run `fast migrate`.
-* If the migration succeeds, congratulations! Your extension has been migrated to Fast and will be located one directory up with the same name as your extension.
+## ⚠️ Prerequisites
+Install the [FAST-CLI](https://github.com/jewelshkjony/fast-cli/wiki/Installation) if already not installed.
+
+### ❓️ How to Migrate Rush Project
+To migrate your extension built with Rush, follow these steps:
+1. Open or navigate terminal at where you want to create the migrated project.
+2. Run `fast migrate rush <rush.yml>`.
+2.1. `<rush.yml>`, here you need to set the absolute path of the `rush.yml` file.
+2.2. If the migration fails, there may be errors in your extension's sources. Fix them and re-run migrate command.
+3. If the migration succeeds, congratulations! Your extension has been migrated to FAST and will be located one directory up with the same name as your extension.
 
 ## FAQs
 1. **Why do I get the "rush.yml is not found!" error?**  
