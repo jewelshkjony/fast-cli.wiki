@@ -1,3 +1,5 @@
+This is mandatory to define `@DesignerComponent` annotation to declare the component class. In this way you'll be able to use Multi-component within a single extension.
+
 ## Example
 
 ```java
