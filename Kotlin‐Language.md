@@ -31,7 +31,8 @@ kotlin_version: 1.8.0
 ```
 
 2. Now sync project by running `fast sync` (mandatory).
-3. You're done. Now FAST will use this new compiler to compile kotlin sources.
+3. If necessary, FAST will download the specific compiler. Wait until it downloads. 
+4. You're done. FAST will now use the specified compiler for compiling Kotlin sources for this project.
 
 ### Frequently Asked Questions
 
