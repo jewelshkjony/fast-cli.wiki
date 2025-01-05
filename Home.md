@@ -2,24 +2,22 @@
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
 ## 🌟 Features
+- 🔥 Maven dependency resolver.
 - 🔥 Dynamic Kotlin Compiler.
 - 🔥 Integration of R8 Shrinker.
-- 🔥 Maven dependency resolver.
-- Support for `.aar` files as dependencies.
-- Java 8 support, including lambda expressions (`()->`).
+- 🔥 Support `AAR` as dependencies.
+- Java 8 support, including lambda expressions `()->`.
 - Seamless support for Java and Kotlin languages.
 - Support for Multi-component in extension.
-- Integration of new red helper/drop-down blocks.
+- Integration of new red drop-down helper blocks.
 - Up-to-date ProGuard library 7.6.1.
 - Generates a smaller size of extension.
-- `@annotations` less source codes.
-- All `@annotations` will be removed from built aix.
-- Optimizer to optimize aix size even no ProGuard.
-- Ability to declare manifest attributes in AndroidManifest.xml.
-- Code suggestions on VSCode, Eclipse, IntelliJ IDEA and Android Studio.
-- Filter Mit App Inventor provided classes to reduce the aix size.
-- Project migration to FAST from Rush, extension-template & MIT AI2 source based extension.
-- Jetifier to make Android Support libraries compatible with Androidx.
+- All `@annotations` will be removed from built AIX.
+- Ability to declare manifest in AndroidManifest.xml.
+- Code suggestions on VSCode, Eclipse, IntelliJ IDEA & Android Studio.
+- Ability to filter AI2 provided classes to reduce the AIX size.
+- Auto Project migration from Rush, extension-template & AI2 source based project.
+- Jetifier to migrate Android support libraries to Androidx.
 
 ## 🤝 Supported OS
 - Windows
@@ -37,7 +35,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 2. Run `fast create <extension_name>` and simply follow the prompts.
 3. Your brand-new **FAST** project is ready to go! 🎉
 
-## 📁 Building a FAST Project
+## 💽 Building a FAST Project
 1. Open or navigate terminal at where your project is.
 2. Run `fast build`, once the build process finishes, your extension will be available in the out directory.
 3. Congratulations! You've just built your first **FAST** extension.<br>
@@ -50,7 +48,7 @@ If you examine the generated Java file for your extension, you'll notice that th
 Instead of traditional build configurations and minimum Android SDK requirements, **FAST** uses a config file called `fast.yml`. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Config File](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) Wiki.
 
 > ### Note
-> Dependencies and assets specified in `fast.yml` must be placed in the `deps` and `assets` directories, respectively.
+> Dependencies and assets specified in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) must be placed in the `deps` and `assets` directories, respectively.
 
 ## 🈸 AndroidManifest.xml
 Writing Java @annotations to define Android manifest elements is very painful.<br>
