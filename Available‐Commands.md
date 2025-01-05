@@ -3,12 +3,12 @@ From v2.2.0+, **FAST** provides total **7** commands.
 ### 🔰 List of Available Commands
 These below commands are currently available.
 1. [create](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-create)
-2. [build](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-build)
-3. [sync](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-sync)
-4. [clean](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-clean)
-5. [migrate](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-migrate)
-6. [jetify](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-jetify)
-7. [upgrade](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#1%EF%B8%8F%E2%83%A3-upgrade)
+2. [build](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#2%EF%B8%8F%E2%83%A3-build)
+3. [sync](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#3%EF%B8%8F%E2%83%A3-sync)
+4. [clean](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#4%EF%B8%8F%E2%83%A3-clean)
+5. [migrate](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#5%EF%B8%8F%E2%83%A3-migrate)
+6. [jetify](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#6%EF%B8%8F%E2%83%A3-jetify)
+7. [upgrade](https://github.com/jewelshkjony/fast-cli/wiki/Available%E2%80%90Commands#7%EF%B8%8F%E2%83%A3-upgrade)
 
 ## 1️⃣ create
 This command is for creating a new FAST extension project.<br>
