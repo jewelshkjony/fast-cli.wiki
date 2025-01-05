@@ -1,11 +1,12 @@
-The build command is used to compile extensions created with Fast. You can run it by executing `fast build <flag>`, where `<flag>` represents any supported options. The resulting AIX file will be located in the `./out` directory.
+The build command is used to compile extensions created with FAST. You can run it by executing `fast build <args>`, where `<args>` represents any supported options. The resulting AIX file will be located in the `out` directory.
 
-> ### Note
-> If you're using Windows, avoid using CMD (Command Prompt). There's a known issue with Fast that leads to unexpected behavior when run in CMD. Instead, use PowerShell or Git Bash.
+## 🤝 Supported flags
 
-## Supported flags
-
-| Flag | Description |
+| Argument | Description |
 --- | ---
-`-r` | This flag designates the current build as a release build. When marked as a release build, Fast applies additional optimizations, resulting in a smaller AIX file.
- 
+`-d` | This argument indicates the current build as a debug build. Helpful for debugging the extension.
+`-r` | This argument indicates the current build as a release build. When marked as a release build, FAST applies optimizations with ProGuard, resulting in a smaller AIX file.
+`-s` | This argument indicates the current build as a release build, FAST applies optimizations with R8 shrinker, resulting in a smaller AIX file.
+ `-o` | This argument indicates to optimize the size of AndroidRuntime.jar by applying hard zip compression.
+`-a` | This argument prevents re-arranging blocks in order to source.
+`-dx` | This argument indicates to generate the DEX Bytecode by the R8 dexer, resulting in smaller `classes.jar`. Pass it only when `-s` is passed.
