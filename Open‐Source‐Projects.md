@@ -8,3 +8,6 @@ Here are some open-source projects built with FAST that you might find instructi
 
 #### ✌️ Projects with Multi-components
 * [DiscordInventor](https://github.com/iagolirapasssos/Discord-Inventor/tree/main/discord-inventor)
+
+#### 🍯 Projects using JAR as libraries
+* [DevxShop](https://github.com/codewithhadii/Devx-Shop)
