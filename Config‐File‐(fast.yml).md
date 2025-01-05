@@ -21,5 +21,5 @@ assets | ❌ | empty | Extension assets. [Should be present into assets director
 auto_version | ❌ | true| Enable to increment the version number of each component during build.
 deannonate | ❌ | true| Enable to remove @annotations from the extension.
 filter_mit_classes | ❌ | false | Enable to skip matching classes provided by AI2.
-mock_js | ❌ | empty | Mock JS for each Component. [Should be present into assets directory]. The file name should be like `ComponentName.mock.js`. {Upcoming feature}
-mock_css | ❌ | empty | Dedicated CSS for each mock. [Should be present into assets directory]. The file name should be like `ComponentName.mock.css`. {Upcoming feature}
+mock_js | ❌ | empty | Mock JS for each Component. [Should be present into assets directory]. The file name should be like `ComponentName.mock.js`. `Upcoming feature`
+mock_css | ❌ | empty | Dedicated CSS for each mock. [Should be present into assets directory]. The file name should be like `ComponentName.mock.css`. `Upcoming feature`
