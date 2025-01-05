@@ -36,7 +36,7 @@ This command is for building a FAST extension project. Learn more [from here](ht
 This command is for synchronize your project. If you use any remote dependencies so you need to run this command to resolve those dependencies. Also when you change `kotlin_version` in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) you need to run this command. Learn more [from here](https://github.com/jewelshkjony/fast-cli/wiki#-project-synchronization).
 
 ## 4️⃣ clean
-This command is for cleaning your project. This cleaning process will delete all caches from your project.
+This command is for cleaning your project. This cleaning process will delete all caches from your project. If you want to delete the `out` directory, pass `-x` as an argument with this command.
 
 ## 5️⃣ migrate
 This command is for migrating `Rush`, `extension-template` or `App Inventor` source based extension project to FAST within a few seconds. Learn more [from here](https://github.com/jewelshkjony/fast-cli/wiki/Migrate%E2%80%90command).
