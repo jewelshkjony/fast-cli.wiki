@@ -1,8 +1,8 @@
 Assuming you are using FAST and want to upgrade it to the latest version. There are 3 ways to upgrade FAST to the latest version:
 
 1. Running [upgrade](https://github.com/jewelshkjony/fast-cli/wiki/Upgradation#upgrade-by-command) command (recommended)
-2. Running terminal [scripts]()
-3. Manual [Process]().
+2. Running terminal [scripts](https://github.com/jewelshkjony/fast-cli/wiki/Upgradation#upgrade-by-scripts)
+3. Manual [Process](https://github.com/jewelshkjony/fast-cli/wiki/Upgradation#%EF%B8%8F-manual-process).
 
 ### Upgrade by Command
 This is the recommended way to upgrade FAST to the latest version.
