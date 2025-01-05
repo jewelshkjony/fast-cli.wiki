@@ -7,7 +7,7 @@ FAST v2.0.0+ comes with the support for resolving remote dependencies with [Apac
 4. [JitPack](https://jitpack.io/)
 
 ### ❓️ How to add custom repositories?
-If the library you want to use is not available in [default repositories](https://github.com/jewelshkjony/fast-cli/wiki/_new#-default-repositories), add them in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) by specifying their URLs like below:
+If the library you want to use is not available in [default repositories](https://github.com/jewelshkjony/fast-cli/wiki/MavenResolver#-default-repositories), add them in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) by specifying their URLs like below:
 
 ```yaml
 repositories:
@@ -15,7 +15,7 @@ repositories:
 ```
 
 ### ❓️ How to use remote dependencies?
-Before adding any libraries make sure that the repositories is present in [default repositories](https://github.com/jewelshkjony/fast-cli/wiki/_new#-default-repositories) or you've added the custom repo [here](https://github.com/jewelshkjony/fast-cli/wiki/_new#%EF%B8%8F-how-to-add-custom-repositories).
+Before adding any libraries make sure that the repositories is present in [default repositories](https://github.com/jewelshkjony/fast-cli/wiki/MavenResolver#-default-repositories) or you've added the custom repo [here](https://github.com/jewelshkjony/fast-cli/wiki/MavenResolver#%EF%B8%8F-how-to-add-custom-repositories).
 
 Including remote dependencies into your project is super easy. See example below:
 
@@ -25,4 +25,23 @@ dependencies:
 - com.startapp:inapp-sdk:5.1.0
 ```
 
-⚠️ To resolve these libraries and their transitive dependencies into your project, you should perform `fast sync`.
+* ⚠️ To resolve these libraries and their transitive dependencies into your project, you should perform `fast sync`.
+* These libraries will be included as **runtime** dependencies.
+
+### 👨‍💻 Resolving Compile-time dependencies
+Before adding any libraries make sure that the repositories is present in [default repositories](https://github.com/jewelshkjony/fast-cli/wiki/MavenResolver#-default-repositories) or you've added the custom repo [here](https://github.com/jewelshkjony/fast-cli/wiki/MavenResolver#%EF%B8%8F-how-to-add-custom-repositories).
+
+Compile-time dependencies will not be included with the extension. But these may be required during compilation process. See example below:
+
+```yaml
+compile_time:
+- androidx.browser:browser:1.0.0
+```
+
+### 🚫 Exclusion
+Define dependencies those are should be skipped during resolving. See example below:
+
+```yaml
+excludes:
+- androidx.tracing:tracing:1.0.0
+```
