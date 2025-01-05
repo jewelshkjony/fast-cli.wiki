@@ -11,6 +11,7 @@ If the library you want to use is not available in [default repositories](https:
 
 ```yaml
 repositories:
+- https://maven.xwiki.org/releases/
 - https://repo.spring.io/plugins-release/
 ```
 
@@ -21,8 +22,8 @@ Including remote dependencies into your project is super easy. See example below
 
 ```yaml
 dependencies:
-- androidx.viewpager2:viewpager2:1.0.0
 - com.startapp:inapp-sdk:5.1.0
+- androidx.viewpager2:viewpager2:1.0.0
 ```
 
 * ⚠️ To resolve these libraries and their transitive dependencies into your project, you should perform `fast sync`.
