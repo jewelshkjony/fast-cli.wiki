@@ -66,6 +66,7 @@ When building your extension with the (`-r`) argument, **FAST** obfuscates, shri
 If you want to use the **R8** shrinker tool instead of **ProGuard** so pass `-s` as an argument instead of `-r`.
 
 ## 🔃 Project Synchronization
-You need to run `fast sync` command to synchronize your project.<br>
+To synchronize your project, execute the `fast sync` command. This will download any necessary or missing dependencies and integrate them into your project.
+
 * Why/when Sync is Required?<br>
 Answer: When you modify, add or removed libraries from `dependencies`, `compile_time` or `excludes` you need to sync your project. Also when you make changes in `kotlin` or `kotlin_version` you need to sync your project.
