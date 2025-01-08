@@ -25,9 +25,6 @@ When you're using multi-components and need to declare specific manifest stuff f
   <component name="MySecondComponent">
     <application>
       <meta-data android:name="com.startapp.sdk.RETURN_ADS_ENABLED" android:value="false" />
-      <activity android:name="com.facebook.ads.AudienceNetworkActivity" 
-        android:configChanges="keyboardHidden|orientation|screenSize" 
-        android:exported="false" />
       <activity
         android:name="io.bidmachine.nativead.view.VideoPlayerActivity" />
     </application>
@@ -35,8 +32,6 @@ When you're using multi-components and need to declare specific manifest stuff f
     <queries>
       <intent>
         <action android:name="android.intent.action.VIEW" />
-        <category android:name="android.intent.category.BROWSABLE" />
-        <data android:scheme="https" />
       </intent>
     </queries>
   
