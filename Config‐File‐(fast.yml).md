@@ -18,6 +18,7 @@ dependencies | ❌ | empty | Extension dependencies [JAR & AAR Should be present
 compile_time | ❌ | empty | Define compile-time dependencies only [Remote only]
 excludes | ❌ | empty | Define dependencies those are should be skipped during resolving. [Remote only]
 assets | ❌ | empty | Extension assets. [Should be present into assets directory]
+gen_docs | ❌ | true | Enable to write documentation for your extension during build.
 auto_version | ❌ | true| Enable to increment the version number of each component during build.
 deannonate | ❌ | true| Enable to remove @annotations from the extension.
 filter_mit_classes | ❌ | false | Enable to skip matching classes provided by AI2.
