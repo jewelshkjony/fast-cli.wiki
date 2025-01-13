@@ -2,6 +2,7 @@
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
 ## 🌟 Features
+- 🔥 Generates docs in Markdown.
 - 🔥 Maven dependency resolver.
 - 🔥 Dynamic Kotlin Compiler.
 - 🔥 Integration of R8 Shrinker.
