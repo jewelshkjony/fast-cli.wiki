@@ -17,7 +17,7 @@ iwr https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install
 ### 💻 Linux, MacOS & Android Termux
 
 ```sh
-curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
+curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
 ```
 
 ### ⚙️🖥️ Manual Setup for Windows
