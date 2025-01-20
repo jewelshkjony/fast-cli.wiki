@@ -28,7 +28,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 
 ## 🔌 Installation
 - [Using PowerShell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-powershell-windows-only)
-- [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-shell)
+- [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#-linux-macos--android-termux)
 - [Android Termux](https://github.com/buxipro/fast-in-termux)
 
 ## 📂 Creating a New Project
