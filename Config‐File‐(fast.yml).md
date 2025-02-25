@@ -22,6 +22,6 @@ gen_docs | ❌ | boolean | false | Enable to **generate documentation** in **Mar
 auto_version | ❌ | boolean | false | Enable to **increment** the version number of each **component** during build.
 deannonate | ❌ | boolean | false | Enable to remove `@annotations` from the extension.
 filter_mit_classes | ❌ | boolean | false | Enable to skip matching classes provided by **AI2**.
-xmls | ❌ | array | empty | Attach custom [XML](https://github.com/mit-cml/appinventor-sources/pull/3292) to bundle it with **APK**. [Should be present into `assets` within relative directory]
+xmls | ❌ | array | empty | Attach custom [XML](https://github.com/mit-cml/appinventor-sources/pull/3292) to bundle it with **APK**. [Should be present into `assets` directory within relative child directory]
 mock_js | ❌ | array | empty | Mock JS for each Component. [Should be present into `assets` directory]. The file name should be like `ComponentName.mock.js`. [(Upcoming feature)](https://github.com/mit-cml/appinventor-sources/pull/3200)
 mock_css | ❌ | array | empty | Dedicated CSS for each mock. [Should be present into assets directory]. The file name should be like `ComponentName.mock.css`. [(Upcoming feature)](https://github.com/mit-cml/appinventor-sources/pull/3200)
