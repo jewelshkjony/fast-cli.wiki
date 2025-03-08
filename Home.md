@@ -2,6 +2,7 @@
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
 ## 🌟 Features
+- 🔥 Generates blocks as PNG for each builder.
 - 🔥 Attach custom [xml](https://github.com/mit-cml/appinventor-sources/pull/3292) to bundle it with APK.
 - 🔥 Generates docs in Markdown.
 - 🔥 Maven dependency resolver.
