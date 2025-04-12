@@ -8,5 +8,4 @@ The build command is used to compile extensions created with FAST. You can run i
 `-r` | This argument indicates the current build as a release build. When marked as a release build, FAST applies optimizations with ProGuard, resulting in a smaller AIX file.
 `-s` | This argument indicates the current build as a release build, FAST applies optimizations with R8 shrinker, resulting in a smaller AIX file.
  `-o` | This argument indicates to optimize the size of AndroidRuntime.jar by applying hard zip compression.
-`-a` | This argument prevents re-arranging blocks in order to source.
-`-dx` | This argument indicates to generate the DEX Bytecode by the R8 dexer, resulting in smaller `classes.jar`. Pass it only when `-s` is passed.
+`-dx` | This argument indicates to generate the DEX Bytecode by the R8 dexer, resulting in smaller `classes.jar`.
