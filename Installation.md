@@ -69,6 +69,7 @@ Fast          1️⃣
   ┣━ fast.bat 3️⃣
   ┣━ fast.jar 4️⃣
   ┗━ icon.png 5️⃣
+  ┗━ .license 6️⃣
 ```
 
 ## ⁉️ Explanation
@@ -88,3 +89,7 @@ Fast          1️⃣
 5. **`icon.png`**
    * This is the default icon.
    * It'll be used on creating a new extension project.
+
+6. **`.license`&&
+   * This is a must required license file from version 3.
+   * Once you become a premium member, I'll create a unique license file for you.
