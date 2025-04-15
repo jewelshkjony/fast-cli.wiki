@@ -1,6 +1,11 @@
 🏃‍♂️ **FAST** is An Efficient Way to Build App Inventor Extensions For MIT App Inventor 2.<br>
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
+### 🪶 Features of V3 (Premium)
+- 🔥 Gradle Dependency Resolver.
+- 🔥 Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries.
+- 🔥 Support for bundled JDK/JRE (version 8).
+
 ## 🌟 Features
 - 🔥 Generates blocks as PNG for each builder.
 - 🔥 Attach custom [xml](https://github.com/mit-cml/appinventor-sources/pull/3292) to bundle it with APK.
