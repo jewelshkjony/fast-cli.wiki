@@ -9,3 +9,5 @@ The build command is used to compile extensions created with FAST. You can run i
 `-s` | This argument indicates the current build as a release build, FAST applies optimizations with R8 shrinker, resulting in a smaller AIX file.
  `-o` | This argument indicates to optimize the size of AndroidRuntime.jar by applying hard zip compression.
 `-dx` | This argument indicates to generate the DEX Bytecode by the R8 dexer, resulting in smaller `classes.jar`.
+`-gradle` | This argument indicates to use Gradle as resolver.
+`-maven` | This argument indicates to use Maven as resolver.
