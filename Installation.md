@@ -90,6 +90,6 @@ Fast          1️⃣
    * This is the default icon.
    * It'll be used on creating a new extension project.
 
-6. **`.license`&&
+6. **`.license`**
    * This is a must required license file from version 3.
    * Once you become a premium member, I'll create a unique license file for you.
