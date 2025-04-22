@@ -91,5 +91,5 @@ Fast          1️⃣
    * It'll be used on creating a new extension project.
 
 6. **`.license`**
-   * This is a must required license file from version 3.
+   * This is a must required license file to unlock Premium features.
    * Once you become a premium member, I'll create a unique license file for you.
