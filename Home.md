@@ -1,10 +1,10 @@
 🏃‍♂️ **FAST** is An Efficient Way to Build App Inventor Extensions For MIT App Inventor 2.<br>
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
-### 🪶 Features of V3 <kbd>(Premium)</kbd>
+### 🪶 Features of V3 <small>(<kbd>Premium</kbd>)</small>
 - 🔥 Gradle Dependency Resolver.
 - 🔥 Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries.
-- 🔥 Support for bundled JDK/JRE <kbd><small>(version 8)</small></kbd>.
+- 🔥 Support for bundled JDK8/JRE8.
 - 🔥 Maven Dependency Resolver.
 - 🔥 Attach custom [xml](https://github.com/mit-cml/appinventor-sources/pull/3292) to bundle it with APK.
 - 🔥 Ability to use ProGuard rules from runtime AARs.
@@ -17,7 +17,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - 🔥 Support `AAR` as dependencies.
 - 🔥 Seamless support for Java and Kotlin languages.
 - 🔥 Support for Multi-component in extension.
-- 🔥 Integration of new red <kbd>drop-down</kbd> helper blocks.
+- 🔥 Integration of new red <small><kbd>drop-down</kbd></small> helper blocks.
 - 🔥 All `@annotations` will be removed from built AIX even no ProGuard.
 - Up-to-date ProGuard library 7.7.0.
 - Java 8 support, including lambda expressions `()->`.
