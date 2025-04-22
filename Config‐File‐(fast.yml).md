@@ -8,6 +8,7 @@ author | ✅ | text | FAST | The **name** of the extension developer
 min_sdk | ✅ | number | 7 | Define the **minimum** Android SDK level your extension supports.
 proguard | ❌ | boolean | false | If enabled, extension will be optimized using **ProGuard**.
 R8 | ❌ | boolean | false | If enabled, extension will be optimized using **R8**.
+collect_rules | ❌️ | boolean | false | Enable to collect ProGuard/R8 rules from runtime AARs.
 kotlin | ❌ | boolean | false | If enabled, **Kotlin Standard** Libraries will be **included** with the extension.
 kotlin_version | ❎ | number | 1.9.24 | Kotlin **Compiler version** (Required when `kotlin` is enabled)
 desugar_sources | ❌ | boolean | false | Enable to desugar extension's source code.
