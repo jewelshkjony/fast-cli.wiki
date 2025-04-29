@@ -9,27 +9,13 @@ java version "1.8.0_391
 To install FAST on your system, execute the following commands in the appropriate shell.
 
 ### 🖥️ Windows (PowerShell)
-
-(<kbd>Premium Version</kbd>)
 ```ps1
 iwr https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/win.ps1 -useb | iex
 ```
 
-(<kbd>Free Version</kbd>)
-```ps1
-iwr https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/latest.ps1 -useb | iex
-```
-
 ### 💻 Linux, MacOS & Android Termux
-
-(<kbd>Premium Version</kbd>)
 ```sh
 curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
-```
-
-(<kbd>Free Version</kbd>)
-```sh
-curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/latest.sh -fsSL | sh
 ```
 
 ### ⚙️🖥️ Manual Setup for Windows
