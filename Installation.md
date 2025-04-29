@@ -23,7 +23,7 @@ curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/instal
 2. Create a new folder by name `Fast`.
 3. Unzip the `fast.zip` to the newly created `Fast` folder.
 4. Copy the absolute path of the `Fast` folder.
-5. Create FAST_HOME environment variable with the copied value (Optional).
+5. Create `FAST_HOME` environment variable with the copied value (Optional).
 6. Set the copied value to path. (mandatory)
 7. You're done.<br>
 Now open the terminal and write `fast -v` to check the installed version.
@@ -34,7 +34,7 @@ This [tutorial video](https://youtu.be/SAGu58KTDww) might be helpful for you.
 1. Download the `fast.zip` [from here](https://github.com/jewelshkjony/fast-cli/releases/latest).
 2. Create a new folder by name `Fast`.
 3. Unzip the `fast.zip` to the newly created `Fast` folder.
-4. Delete the fast.bat file. (This file is only for Windows)
+4. Delete the `fast.bat` file. (This file is only for Windows)
 5. Copy the absolute path of the `Fast` folder.
 6. Edit the `.bashrc` or `.zshrc` and add below lines:
 ```.sh
