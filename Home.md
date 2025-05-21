@@ -1,15 +1,16 @@
 🏃‍♂️ **FAST** is An Efficient Way to Build App Inventor Extensions For MIT App Inventor 2.<br>
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
-### 🪶 Features of V3 <small>(<kbd>Premium</kbd>)</small>
-- 🔥 Gradle Dependency Resolver.
-- 🔥 Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries.
-- 🔥 Support for bundled JDK8/JRE8.
-- 🔥 Maven Dependency Resolver.
-- 🔥 Attach custom [xml](https://github.com/mit-cml/appinventor-sources/pull/3292) to bundle it with APK.
-- 🔥 Ability to use ProGuard rules from runtime AARs.
+🏅 If you are interested in accessing its premium features, please consider making a [request for premium](https://buymeacoffee.com/jewelshkjony/e/412700) access.
 
-## 🌟 Features
+### 🪶 Features
+- 🔥 Gradle Dependency Resolver (<kbd>Premium</kbd>).
+- 🔥 Maven Dependency Resolver <small>(<kbd>Premium</kbd>)</small>.
+- 🔥 Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries (<kbd>Premium</kbd>).
+- 🔥 Attach Custom [XML](https://github.com/mit-cml/appinventor-sources/pull/3292) (<kbd>Premium</kbd>).
+- 🔥 Support for bundled `JRE11` (<kbd>Premium</kbd>).
+- 🔥 Ability to apply ProGuard rules from runtime AARs (<kbd>Premium</kbd>).
+- 🔥 Added support for GitHub Actions workflows.
 - 🔥 Generates blocks as PNG for each builder.
 - 🔥 Generates docs in Markdown.
 - 🔥 Dynamic Kotlin Compiler.
