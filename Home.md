@@ -1,4 +1,4 @@
-🏃‍♂️ **FAST** is An Efficient Way to Build App Inventor Extensions For MIT App Inventor 2.<br>
+🏃‍♂️ **FAST** is An Efficient Way to Build & Publish App Inventor Extensions.<br>
 With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
 
 🏅 If you are interested in accessing its premium features, please consider making a [request for premium](https://buymeacoffee.com/jewelshkjony/e/412700) access.
