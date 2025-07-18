@@ -37,6 +37,8 @@ This [tutorial video](https://youtu.be/SAGu58KTDww) might be helpful for you.
 4. Delete the `fast.bat` file. (This file is only for Windows)
 5. Copy the absolute path of the `Fast` folder.
 6. Edit the `.bashrc` or `.zshrc` and add below lines:
+
+From JDK 8 to 23:
 ```.sh
 export FAST_HOME="<absolute path of the Fast folder>"
 
@@ -44,6 +46,16 @@ fast() {
     java -jar "$FAST_HOME/fast.jar" "$@"
 }
 ```
+
+From JDK 24 and above:
+```.sh
+export FAST_HOME="<absolute path of the Fast folder>"
+
+fast() {
+    java --enable-native-access=ALL-UNNAMED -jar "$FAST_HOME/fast.jar" "$@"
+}
+```
+
 7. Save it.
 8. You're done.<br>
 Now open the terminal and write `fast -v` to check the installed version.
