@@ -28,7 +28,7 @@ curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/instal
 7. You're done.<br>
 Now open the terminal and write `fast -v` to check the installed version.
 
-This [tutorial video](https://youtu.be/SAGu58KTDww) might be helpful for you.
+This [tutorial video](https://www.youtube.com/watch?v=SAGu58KTDww&list=PLczFHGJFYQrlIbcD-Qm3XrFAYSjwGDcWc) might be helpful for you.
 
 ### ⚙️💻 Manual Setup for Linux, MacOS, Android Termux
 1. Download the `fast.zip` [from here](https://github.com/jewelshkjony/fast-cli/releases/latest).
@@ -59,6 +59,8 @@ fast() {
 7. Save it.
 8. You're done.<br>
 Now open the terminal and write `fast -v` to check the installed version.
+
+This [tutorial video](https://www.youtube.com/watch?v=d9Z5irgtkZE&list=PLczFHGJFYQrlIbcD-Qm3XrFAYSjwGDcWc) might be helpful for you.
 
 ## 🧾 Fast Tree
 ```
