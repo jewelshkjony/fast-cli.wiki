@@ -4,23 +4,27 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 🏅 If you are interested in accessing its premium features, please consider making a [request for premium](https://buymeacoffee.com/jewelshkjony/e/412700) access.
 
 ## 🪶 Features
-- 🏅 Gradle Dependency Resolver <small>(<kbd>Premium</kbd>)</small>.
-- 🏅 Maven Dependency Resolver <small>(<kbd>Premium</kbd>)</small>.
-- 🏅 Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries <small>(<kbd>Premium</kbd>)</small>.
-- 🏅 Attach Custom [XML](https://github.com/mit-cml/appinventor-sources/pull/3292) <small>(<kbd>Premium</kbd>)</small>.
-- 🏅 Support for bundled `JRE11` <small>(<kbd>Premium</kbd>)</small>.
-- 🏅 Ability to apply ProGuard rules from runtime AARs <small>(<kbd>Premium</kbd>)</small>.
-- 🔥 Added support for GitHub Actions workflows.
-- 🔥 Generates blocks as PNG for each builder.
-- 🔥 Generates docs in Markdown.
-- 🔥 Dynamic Kotlin Compiler.
-- 🔥 Integration of R8 Shrinker.
-- 🔥 Support `AAR` as dependencies.
-- 🔥 Seamless support for Java and Kotlin languages.
-- 🔥 Support for Multi-component in extension.
-- 🔥 Integration of new red <small><kbd>drop-down</kbd></small> helper blocks.
-- 🔥 All `@annotations` will be removed from built AIX even no ProGuard.
-- Up-to-date ProGuard library 7.7.0.
+<kbd>🥇 Premium features</kbd>
+- Gradle Dependency Resolver.
+- Maven Dependency Resolver.
+- Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries.
+- Attach Custom [XML](https://github.com/mit-cml/appinventor-sources/pull/3292).
+- Ability to apply ProGuard/R8 rules from runtime AARs.
+
+<kbd>🔥 Hot features</kbd>
+- Added support for GitHub Actions workflows.
+- Generates blocks as PNG for each builder.
+- Generates docs in Markdown.
+- Dynamic Kotlin Compiler.
+- Integration of R8 Shrinker.
+- Support `AAR` as dependencies.
+- Seamless support for Java and Kotlin languages.
+- Support for Multi-component in extension.
+- Integration of new red <small><kbd>drop-down</kbd></small> helper blocks.
+- All `@annotations` will be removed from built AIX even no ProGuard.
+- Dynamic ProGuard library.
+
+<kbd>Other features</kbd>
 - Java 8 support, including lambda expressions `()->`.
 - Generates a smaller size of extension.
 - Ability to declare manifest in AndroidManifest.xml.
@@ -37,8 +41,8 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 
 ## 🔌 Installation
 - [Using PowerShell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-powershell-windows-only)
-- [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#-linux-macos--android-termux)
-- [Android Termux](https://github.com/buxipro/fast-in-termux)
+- [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#-linux--macos)
+- [Android Termux](https://github.com/jewelshkjony/fast-cli/wiki/Installation#%EF%B8%8F-setup-process-for-android-termux)
 
 ## 📂 Creating a New Project
 1. Open or navigate terminal at where you want to create your extension project.
