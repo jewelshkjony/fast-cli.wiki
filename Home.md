@@ -7,31 +7,35 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 <kbd>🥇 Premium features</kbd>
 - Gradle Dependency Resolver.
 - Maven Dependency Resolver.
-- Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/2230) Libraries.
+- Attach [AAR](https://github.com/mit-cml/appinventor-sources/pull/3555) Libraries.
 - Attach Custom [XML](https://github.com/mit-cml/appinventor-sources/pull/3292).
 - Ability to apply ProGuard/R8 rules from runtime AARs.
 
 <kbd>🔥 Hot features</kbd>
-- Added support for GitHub Actions workflows.
-- Generates blocks as PNG for each builder.
+- Dynamic Android compile SDK API level.
 - Generates docs in Markdown.
-- Dynamic Kotlin Compiler.
-- Integration of R8 Shrinker.
-- Support `AAR` as dependencies.
-- Seamless support for Java and Kotlin languages.
-- Support for Multi-component in extension.
-- Integration of new red <small><kbd>drop-down</kbd></small> helper blocks.
-- All `@annotations` will be removed from built AIX even no ProGuard.
+- Generates blocks as PNG for each builder when `-b` passed.
 - Dynamic ProGuard library.
+- Integration of R8 Shrinker.
+- Dynamic Kotlin Compiler.
+- Seamless support for Java and Kotlin languages.
+- Support `AAR` as dependencies.
+- Support for multi-components in extension.
+- Integration of new red <small><kbd>drop-down</kbd></small> helper blocks.
+- All `@annotations` will be removed from built AIX even no ProGuard/R8.
+- Added support for GitHub Actions workflows.
 
-<kbd>Other features</kbd>
-- Java 8 support, including lambda expressions `()->`.
-- Generates a smaller size of extension.
-- Ability to declare manifest in AndroidManifest.xml.
+<kbd>💧 Cool features</kbd>
 - Code suggestions on VSCode, Eclipse, IntelliJ IDEA & Android Studio.
-- Ability to filter AI2 provided classes to reduce the AIX size.
+- Ability to declare manifest in AndroidManifest.xml.
+- Support shorthand class names `(e.g., .MyService)` in manifest.
+- Keep classes declared in manifest automatically when `-m` passed.
 - Auto Project migration from Rush, extension-template & AI2 source based project.
 - Jetifier to migrate Android support libraries to Androidx.
+- Java 8 support, including lambda expressions `()->`.
+- Generates a smaller size of extension.
+- Ability to filter AI2 provided classes to reduce the AIX size.
+- Ready for server side integration.
 
 ## 🤝 Supported OS
 - Windows
@@ -62,7 +66,7 @@ If you examine the generated Java file for your extension, you'll notice that th
 Instead of traditional build configurations and minimum Android SDK requirements, **FAST** uses a config file called `fast.yml`. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Config File](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) Wiki.
 
 > ### Note
-> Dependencies and assets specified in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) must be placed in the `deps` and `assets` directories, respectively.
+> Local dependencies and assets specified in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) must be placed in the `deps` and `assets` directories, respectively.
 
 ## 🈸 AndroidManifest.xml
 Writing Java @annotations to define Android manifest elements is very painful.<br>
