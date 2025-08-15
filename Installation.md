@@ -64,7 +64,7 @@ Now open the terminal and write `fast -v` to check the installed version.
 ### ⚙️📱 Setup Process for Android Termux
 1. Download and install the [MT Manager.apk](https://github.com/jewelshkjony/fast-cli/raw/refs/heads/main/resources/MT%20Manager-v2.14.5.apk)
 2. Download and install the latest [termux-app_vx.x.x+github-debug_arm64-v8a.apk](https://github.com/termux/termux-app/releases/latest) from here.
-3. Run below command and provide storage permission:
+3. Open Termux app and run below command and provide storage permission:
 ```.sh
 termux-setup-storage
 ```
