@@ -44,7 +44,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - Android <small>(Termux)</small>
 
 ## 🔌 Installation
-- [Using PowerShell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#using-powershell-windows-only)
+- [Using PowerShell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#%EF%B8%8F-windows-powershell)
 - [Using Shell](https://github.com/jewelshkjony/fast-cli/wiki/Installation#-linux--macos)
 - [Android Termux](https://github.com/jewelshkjony/fast-cli/wiki/Installation#%EF%B8%8F-setup-process-for-android-termux)
 
