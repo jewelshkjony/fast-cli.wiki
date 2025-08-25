@@ -5,21 +5,26 @@
   ┣━ .fast
   ┣━ .idea
   ┣━ .vscode
-  ┣━ assets  1️⃣  
-  ┣━ deps    2️⃣ 
-  ┣━ out
-  ┣━ src
+  ┣━ assets 1️⃣ 
+  ┣━ aidl 2️⃣
+  ┃    ┗━ <domain>
+  ┃        ┗━ <company>
+  ┃            ┗━ <example>
+  ┃                ┗━ <SourceName>.aidl 3️⃣
+  ┣━ deps 4️⃣
+  ┣━ out 5️⃣
+  ┣━ src 6️⃣
   ┃    ┣━ <domain>
   ┃    ┃   ┗━ <company>
   ┃    ┃       ┗━ <extensionname>
-  ┃    ┃           ┗━ <ExtensionName>.java  3️⃣ 
+  ┃    ┃           ┗━ <ExtensionName>.java 7️⃣  
   ┃    ┃           ┗━ <RelevantSource>.kt
-  ┃    ┣━ AndroidManifest.xml  4️⃣ 
-  ┃    ┗━ proguard-rules.pro   5️⃣ 
+  ┃    ┣━ AndroidManifest.xml 8️⃣
+  ┃    ┗━ proguard-rules.pro 9️⃣ 
   ┣━ .classpath
   ┣━ .gitignore
   ┣━ .project
-  ┣━ fast.yml  6️⃣
+  ┣━ fast.yml 🔟
   ┗━ README.md
 ```
 
@@ -27,6 +32,11 @@
 
 1. **`assets` directory**  
    * This is where you store all your extension's assets.
+
+2. **`aidl` directory**
+   * This is the root/parent directory root for .aidl files.
+
+3. **
 
 2. **`deps` directory**  
    * This is where you keep your extension's dependencies (JAR, AAR).
