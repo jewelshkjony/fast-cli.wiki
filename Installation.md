@@ -97,7 +97,7 @@ fast() {
 13. You're done.<br>
 Enjoy the FAST-CLI on Android Termux.
 
-<u>Note:</u> This [tutorial video](https://www.youtube.com/watch?v=d9Z5irgtkZE&list=PLczFHGJFYQrlIbcD-Qm3XrFAYSjwGDcWc) might be helpful for you.
+<u>Note:</u> This [tutorial video](https://www.youtube.com/watch?v=xNimfgQ4uDU&list=PLczFHGJFYQrlIbcD-Qm3XrFAYSjwGDcWc) might be helpful for you.
 
 ## 🧾 Fast Tree
 ```
