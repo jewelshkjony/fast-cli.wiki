@@ -97,6 +97,8 @@ fast() {
 13. You're done.<br>
 Enjoy the FAST-CLI on Android Termux.
 
+<u>Tips:</u> You might like to code with [Acode](https://github.com/jewelshkjony/fast-cli/raw/refs/heads/main/resources/Acode-v1.11.6.apk).
+
 <u>Note:</u> This [tutorial video](https://www.youtube.com/watch?v=xNimfgQ4uDU&list=PLczFHGJFYQrlIbcD-Qm3XrFAYSjwGDcWc) might be helpful for you.
 
 ## 🧾 Fast Tree
