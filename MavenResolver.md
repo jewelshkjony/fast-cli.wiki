@@ -47,6 +47,7 @@ Define dependencies those are should be skipped during resolving. See example be
 ```yaml
 excludes:
 - androidx.tracing:tracing:1.0.0
+- org.jetbrains.kotlin:kotlin-stdlib:*
 ```
 
 * ⚠️ You should perform `fast sync`.
