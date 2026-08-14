@@ -1,12 +1,12 @@
 🏃‍♂️ **FAST** (<ins>Feature-rich AppInventor Source Terminal</ins>) is An Efficient Way to Build & Publish App Inventor Extensions.<br>
-With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent`.<br>
+With **FAST**, you no longer need to use any class level annotations except `@DesignerComponent` or `@Component`.<br>
 
 🏅 If you are interested in accessing its premium features, please consider making a request for a ([weekly](https://buymeacoffee.com/jewelshkjony/e/491987)/[monthly](https://buymeacoffee.com/jewelshkjony/e/491973)/[yearly](https://buymeacoffee.com/jewelshkjony/e/491976)/[lifetime](https://buymeacoffee.com/jewelshkjony/e/412700)) premium access.
 
 ## 🪶 Features
 <kbd>🥇 Premium features</kbd>
+- Core Library Desugaring.
 - FastGuad (String Obfuscator).
-- Syntax-Level Obfuscation.
 - Gradle Dependency Resolver.
 - Maven Dependency Resolver.
 - Support for `manifests-merging` feature.
