@@ -1,4 +1,4 @@
-The config file, `fast.yml`, replaces MIT App Inventor 2 annotations such as `UsesLibraries` and `UsesAssets`. Written in YAML format, it defines your extension's configuration, including its dependencies, and required assets with additional build configuration.
+The config `fast.yml` file replaces MIT App Inventor 2 annotations such as `UsesLibraries` and `UsesAssets`. Written in YAML format, it defines your extension's configuration, including its dependencies, and required assets with additional build configuration.
 * **
 
 ### author
@@ -10,6 +10,8 @@ Example:
 author: JEWEL
 ```
 
+`Default Value` : `FAST`
+
 ### min_sdk
 * **
 The minimum version number of the Android SDK the extension needs in order to function properly. It must be greater than or equal to `14`.
@@ -18,6 +20,8 @@ Example:
 ```yaml
 min_sdk: 14
 ```
+
+`Default Value` : `14`
 
 ### compile_sdk
 * **
@@ -28,9 +32,13 @@ Example:
 compile_sdk: 35
 ```
 
+`Default Value` : `35`
+
 ### java_home
 * **
-Set project specific JDK home. Requires premium access. This attribute is helpful when your project requires a specific version of JDK but your system has a different version of JDK installed.
+Set project specific JDK home. This attribute is helpful when your project requires a specific version of JDK but your system has a different version of JDK installed.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -39,7 +47,9 @@ java_home: F:/MyFolder/Java/jdk-11
 
 ### default_args
 * **
-Define default arguments using space-separated values. Requires premium access. This attribute is helpful when we need to write arguments with each build/sync command.
+Define default arguments using space-separated values. This attribute is helpful when we need to write arguments with each build/sync command.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -48,24 +58,37 @@ default_args: -r -b
 
 ### resolver
 * **
-Select resolver tool between `gradle/maven` to fetch transitive dependencies. Requires premium access.
+Select resolver tool between `gradle/maven` to fetch transitive dependencies.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
 resolver: gradle
 ```
 
+`Default Value` : `gradle`
+
 ### repositories
-Default repositories are Maven Central, Google Maven & Maven Local. If the library you want to use is not available in these repositories, add here by specifying their URLs. Requires premium access.
+* **
+Default repositories are Maven Central, Google Maven & Maven Local. If the library you want to use is not available in these repositories, add here by specifying their URLs.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
 repositories:
 - https://jitpack.io/
+- https://oss.sonatype.org/content/repositories/releases/
 ```
 
+`Default Values` : `Maven Central`, `Google Maven`, `Maven Local`
+
 ### dependencies
+* **
 Runtime dependencies [Remote and Local]. NOTE: Run `fast sync` command before building the extension when you're using local .aar or any remote dependencies. Supports local AAR/JAR and remote dependencies. FAST will resolve transitive dependencies for remote artifacts.
+
+`Required Premium` : `conditional`
 
 Example:
 ```yaml
@@ -76,7 +99,10 @@ dependencies:
 ```
 
 ### compile_time
+* **
 Compile-time dependencies [Remote and Local]. NOTE: Run `fast sync` command before building the extension when you're using local .aar or any remote dependencies. Supports local AAR/JAR and remote dependencies. FAST will resolve transitive dependencies for remote artifacts.
+
+`Required Premium` : `conditional`
 
 Example:
 ```yaml
@@ -87,16 +113,18 @@ compile_time:
 ```
 
 ### excludes
+* **
 Define dependencies to skip during resolve. [Remote and Classes]
 
 Example:
 ```yaml
 excludes:
-- groupId:artifactId:version
+- groupId:artifactId:version (premium)
 - com.example.test.**
 ```
 
 ### assets
+* **
 Extension assets. [Should be present in assets directory]
 
 Example:
@@ -106,7 +134,10 @@ assets:
 ```
 
 ### apply_rules
-Define AAR libraries to apply ProGuard rules from them. [Remote and Local] Requires premium access.
+* **
+Define AAR libraries to apply ProGuard rules from them. [Remote and Local]
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -116,7 +147,10 @@ apply_rules:
 ```
 
 ### aars
-Define AAR libraries to attach with extension. [Remote and Local] Requires premium access.
+* **
+Define AAR libraries to attach with extension. [Remote and Local]
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -126,7 +160,12 @@ aars:
 ```
 
 ### manifests
-Define AAR libraries to merge manifest from them. [Remote and Local] Requires premium access. Run `fast sync -mani` to merge and override the `$PROJECT_DIR/src/AndroidManifest.xml`.
+* **
+Define AAR libraries to merge manifest from them. [Remote and Local]
+
+Run `fast sync -mani` to merge manifests and override to `$PROJECT_DIR/src/AndroidManifest.xml`.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -136,16 +175,24 @@ manifests:
 ```
 
 ### xmls
-Attach custom XML to bundle it with APK. Requires premium access. [Should be present in assets directory within relative child directory]
+* **
+Attach custom XML to bundle it with APK. [Should be present in assets directory within relative child directory]
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
 xmls:
-- <target-path>/myfile.xml
+- targetPath/file.xml
 ```
 
+Here the `target-path` is a sub-directory under `$PROJECT_DIR/assets`. And the xml will be written in `res/<targetPath>/<file.xml>`.
+
 ### shader
-Define packages to relocate them. Requires premium access.
+* **
+Define packages to relocate them. This feature helps to resolve duplicate classes conflicts.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -154,6 +201,7 @@ shader:
 ```
 
 ### kotlin
+* **
 If enabled, Kotlin Standard Libraries will be included with the extension.
 
 Example:
@@ -161,7 +209,10 @@ Example:
 kotlin: true
 ```
 
+`Default Value` : `false`
+
 ### kotlin_version
+* **
 Define specific Kotlin Compiler version if required for your project. Run `fast sync` once to download the specific compiler if missing.
 
 Example:
@@ -169,25 +220,200 @@ Example:
 kotlin_version: 1.9.24
 ```
 
+`Default Value` : `1.9.24`
+
 ### xtend
-If enabled, Xtend Standard Libraries will be included with the extension. Requires premium access.
+* **
+If enabled, Xtend Standard Libraries will be included with the extension.
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
 xtend: true
 ```
 
+`Default Value` : `false`
+
 ### fastguard
-Enable to obfuscate hardcoded string literals. Requires premium access. Supported values (true/false/source)
+* **
+Enable to obfuscate hardcoded string literals. Supported values (true/false/source)
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
 fastguard: true
 ```
 
+`Default Value` : `false`
+
+### minimizer
+* **
+If enabled, unused classes will be removed. [Accepts: boolean or array]
+
+`Require Premium` : `yes` 
+
+Example:
+```yaml
+minimizer: true
+```
+
+`Default Value` : `false`
+
+Alternatively, if you want to exclude specific classes from the minimization process:
+```yaml
+minimizer:
+- com.company.example.**
+```
+
+### R8
+* **
+If enabled, extension will be optimized using R8.
+
+Example:
+```yaml
+R8: true
+```
+
+`Default Value` : `false`
+
+### proguard
+* **
+If enabled, extension will be optimized using ProGuard.
+
+Example:
+```yaml
+proguard: true
+```
+
+`Default Value` : `false`
+
+### desugar_sources
+* **
+Enable to desugar extension's source code. (Requires premium if JDK 11 or above)
+
+`Required Premium` : `conditional`
+
+Example:
+```yaml
+desugar_sources: true
+```
+
+`Default Value` : `false`
+
+### desugar_deps
+* **
+Enable to desugar runtime dependencies. (Requires premium if JDK 11 or above)
+
+`Required Premium` : `conditional`
+
+Example:
+```yaml
+desugar_deps: true
+```
+
+`Default Value` : `false`
+
+### desugar_core
+* **
+Enable to run coreLibraryDesugaring task (beta).
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+desugar_core: true
+```
+
+`Default Value` : `false`
+
+### desugar_dex
+* **
+If enabled, the D8 tool will generate desugared `classes.dex`.
+
+Example:
+```yaml
+desugar_dex: true
+```
+
+`Default Value` : `true`
+
+### syntax
+* **
+Enable to use modern Java (9-25) syntax in extension source code.
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+syntax: true
+```
+
+`Default Value` : `false`
+
+### gen_docs
+* **
+Enable to write docs in Markdown during build. It also generate blocks as PNG for `App Inventor`, `Kodular`, `Niotron` and `AndroidBuilder`. Pass `-b` as an additional argument to trigger the Blocks Generator.
+
+Example:
+```yaml
+gen_docs: true
+```
+
+`Default Value` : `false`
+
+### shadow_blocks
+* **
+Enable to generate blocks with shadow blocks. NOTE: Blocks generator should be enabled.
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+shadow_blocks: true
+```
+
+`Default Value` : `false`
+
+### auto_version
+* **
+Enable to increment the version number of each component during build.
+
+Example:
+```yaml
+auto_version: true
+```
+
+`Default Value` : `false`
+
+### deannonate
+* **
+Enable to remove @annotations from the extension.
+
+Example:
+```yaml
+deannonate: true
+```
+
+`Default Value` : `false`
+
+### filter_mit_classes
+* **
+Enable to skip matching classes provided by AI2. This feature helps to resolve duplicate classes conflicts.
+
+Example:
+```yaml
+filter_mit_classes: true
+```
+
+`Default Value` : `false`
+
 ### mock_js
 * **
 Mock JS for each Component. [Should be present into `assets` directory]. The file name should be like `ComponentName.mock.js`. [(Upcoming feature)](https://github.com/mit-cml/appinventor-sources/pull/3200)
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
@@ -198,6 +424,8 @@ mock_js:
 ### mock_css
 * **
 Dedicated CSS for each mock. [Should be present into assets directory]. The file name should be like `ComponentName.mock.css`. [(Upcoming feature)](https://github.com/mit-cml/appinventor-sources/pull/3200)
+
+`Required Premium` : `yes`
 
 Example:
 ```yaml
