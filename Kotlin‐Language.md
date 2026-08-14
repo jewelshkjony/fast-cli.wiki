@@ -27,7 +27,7 @@ By default FAST provides `v1.9.24`. If you want to change the kotlin compiler ve
 1. Change the `kotlin_version` in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) like below:
 
 ```yaml
-kotlin_version: 1.8.0
+kotlin_version: 1.9.24
 ```
 
 2. Now sync project by running `fast sync` (mandatory).
