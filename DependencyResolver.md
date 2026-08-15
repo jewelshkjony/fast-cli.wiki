@@ -5,6 +5,7 @@ FAST v2.0.0+ comes with the support for resolving remote dependencies with [Apac
 ### 🧡 Default Repositories
 1. [Maven Central](https://repo1.maven.org/maven2/)
 2. [Google Maven](https://maven.google.com/web/m_index.html)
+3. `Maven Local`
 
 ### ❓️ How to add custom repositories?
 If the library you want to use is not available in [default repositories](https://github.com/jewelshkjony/fast-cli/wiki/MavenResolver#-default-repositories), add them in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) by specifying their URLs like below:
