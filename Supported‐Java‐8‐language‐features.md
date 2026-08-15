@@ -1,4 +1,6 @@
-From **FAST** v1.0.0+, Java 8 language features are supported.
+From **FAST** v1.0.0, Java 8 language features are supported.
+
+From **FAST** v7.0.0, modern desugaring is available with [coreLibraryDesugaring](https://developer.android.com/studio/write/java8-support#library-desugaring).
 
 ## Supported Features
 * [Lambda expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
