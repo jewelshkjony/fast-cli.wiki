@@ -23,9 +23,9 @@ These below commands are currently available.
 8. [upgrade](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#upgrade)
 
 # create
-The `create` command is to create a new FAST extension project.
+This command is used to create a new FAST extension project.
 
-Steps to run the `create` command:
+Steps to run this command:
 1. Open or navigate terminal at where you want to create new project.
 2. Run `fast create <ComponentName>`.
 3. Enter the package name. Example: `com.jewel`
@@ -33,14 +33,14 @@ Steps to run the `create` command:
 5. Select language (Java | Kotlin | Xtend) [Default: Java]. Example: `Java`
 6. Done.
 
-Below arguments can be passed with the `create` command:
+Below arguments can be passed with this command:
 | Argument | Description |
 --- | ---
-`-p` | Pass packageName to create project with.
-`-a` | Pass authorName to create project with.
+`-p` | Pass package name to create project with.
+`-a` | Pass author name to create project with.
 `-l` | Pass language name to create project with.
-`-case` | Pass to make the packageName case sensitive.
-`-all` | Pass to write all the available attributes in fast.yml.
+`-case` | Pass to make the package name case sensitive.
+`-all` | Pass to write all the available attributes in `fast.yml`.
 
 Here is one more way to create a project within a single line of commands.
 ```ps1
@@ -48,14 +48,14 @@ fast create <ComponentName> -p <PackageName> -a <AuthorName> -l <Java|Kotlin|Xte
 ```
 
 # sync
-The `sync` command is to synchronize your project. If you use any remote dependencies so you need to run this command to resolve those dependencies. Also when you change `kotlin_version` in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) you need to run this command.
+This command is used to synchronize your project. If you use any remote dependencies so you need to run this command to resolve those dependencies. Also when you change `kotlin_version` in [fast.yml](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) you need to run this command.
 
-Steps to run the `sync` command:
+Steps to run this command:
 1. Open or navigate terminal at where your project is.
 2. Run `fast sync`.
 3. Done.
 
-Below arguments can be passed with the `sync` command:
+Below arguments can be passed with this command:
 | Argument | Description |
 --- | ---
 `-f` | Pass to clear caches before parsing AARs.
@@ -65,14 +65,14 @@ Below arguments can be passed with the `sync` command:
 `--del-local` | Pass to clear the caches of parsed local AARs.
 
 # build
-The build command is used to compile extensions created with FAST. You can run it by executing `fast build <args>`, where `<args>` represents any supported options. The resulting AIX file will be located in the `out` directory.
+This command is used to compile extensions created with FAST. You can run it by executing `fast build <args>`, where `<args>` represents any supported options. The resulting AIX file will be located in the `out` directory.
 
-Steps to run the `build` command:
+Steps to run this command:
 1. Open or navigate terminal at where your project is.
 2. Run `fast build`.
 3. Done.
 
-Below arguments can be passed with the `build` command:
+Below arguments can be passed with this command:
 | Argument | Description |
 --- | ---
 `-r` | This argument indicates the current build as a release build. When marked as a release build, FAST applies optimizations with ProGuard, resulting in a smaller AIX file.
@@ -88,14 +88,17 @@ Below arguments can be passed with the `build` command:
 `-shadow` | Pass to run the blocks generator to generate shadow blocks.
 `-online` | Pass to run Gradle resolver with internet access.
 
-## 4️⃣ clean
+# copy
+This command is used to copy selected blocks into Clipboard.
+
+# clean
 This command is for cleaning your project. This cleaning process will delete all caches from your project. If you want to delete the `out` directory, pass `-x` as an argument with this command.
 
-## 5️⃣ migrate
-This command is for migrating `Rush`, `extension-template` or `App Inventor` source based extension project to FAST within a few seconds. Learn more [from here](https://github.com/jewelshkjony/fast-cli/wiki/Migrate%E2%80%90command).
-
-## 6️⃣ jetify
+# jetify
 This command is for migrating Android support libraries to Androdx. Learn more [from here](https://developer.android.com/tools/jetifier).
 
-## 7️⃣ upgrade
+# migrate
+This command is for migrating `Rush`, `extension-template` or `App Inventor` source based extension project to FAST within a few seconds. Learn more [from here](https://github.com/jewelshkjony/fast-cli/wiki/Migrate%E2%80%90command).
+
+# upgrade
 This command is for upgrading FAST to the latest version. Learn more [from here](https://github.com/jewelshkjony/fast-cli/wiki/Upgradation#upgrade-by-command).
