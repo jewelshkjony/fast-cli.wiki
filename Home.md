@@ -69,7 +69,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 1. Open or navigate terminal at where your project is.
 2. Run `fast build`, once the build process finishes, your extension will be available in the out directory.
 3. Congratulations! You've just built your first **FAST** extension.<br>
-For more details about the `build` command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Build%E2%80%90Command) Wiki.
+For more details about the `build` command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#build) Wiki.
 
 ## ❓ What Makes FAST Different?
 1. If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations except `@DesignerComponent` or `@Component`. Writing the `@DesignerComponent` or `@Component` annotation is mandatory to declare the component class. In this way, you'll be able to use multi-component within a single extension.
