@@ -110,7 +110,7 @@ R8: true
 ```
 
 ## 🔃 Project Synchronization
-To synchronize your project, execute the `fast sync` command. This will download any necessary or missing dependencies and integrate them into your project.
+To synchronize your project, execute the `fast sync` command. This will download any necessary or missing dependencies and integrate them into your project. For more details about the `sync` command and its available flags, visit the [Sync Command](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#sync) Wiki.
 
 * Why/when Sync is Required?
 
