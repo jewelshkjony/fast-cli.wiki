@@ -3,6 +3,7 @@ Similar to an Android Archive (AAR) library, FAST allows you to define the neces
 ### Supported tags
 * Every tag that goes inside the [`<application>`](https://developer.android.com/guide/topics/manifest/application-element) tag.
 * [`<uses-permission>`](https://developer.android.com/guide/topics/manifest/uses-permission-element)
+* [`<uses-feature>`](https://developer.android.com/guide/topics/manifest/uses-feature-element)
 * [`<queries>`](https://developer.android.com/guide/topics/manifest/queries-element)
 
 ### Component Specific
