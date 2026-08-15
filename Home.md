@@ -72,16 +72,14 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 For more details about the `build` command and its available flags, visit the [Build Command](https://github.com/jewelshkjony/fast-cli/wiki/Build%E2%80%90Command) Wiki.
 
 ## ❓ What Makes FAST Different?
-If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations except `@DesignerComponent` or `@Component`. Writing the `@DesignerComponent` or `@Component` annotation is mandatory to declare the component class. In this way, you'll be able to use multi-component within a single extension.
+1. If you examine the generated Java file for your extension, you'll notice that there are no class-level annotations except `@DesignerComponent` or `@Component`. Writing the `@DesignerComponent` or `@Component` annotation is mandatory to declare the component class. In this way, you'll be able to use multi-component within a single extension.
 
-FAST replaced old annotations with new and short annotations. However, old annotations are still supported.
-
-* `@DesignerComponent` -> `@Component`
-* `@DesignerProperty` -> `@Designer`
-* `@SimpleProperty` -> `@Property`
-* `@SimpleFunction` -> `@Function`
-* `@SimpleEvent` -> `@Event`
-
+2. FAST replaced old annotations with new and short annotations. However, old annotations are still supported.
+    * `@DesignerComponent` -> `@Component`
+    * `@DesignerProperty` -> `@Designer`
+    * `@SimpleProperty` -> `@Property`
+    * `@SimpleFunction` -> `@Function`
+    * `@SimpleEvent` -> `@Event`
 
 ## 🗒️ The Config File (`fast.yml`)
 Instead of traditional build configurations and minimum Android SDK requirements, **FAST** uses a config file called `fast.yml`. This file manages everything, including external libraries and assets required by your extension. To learn more, visit the [Config File](https://github.com/jewelshkjony/fast-cli/wiki/Config%E2%80%90File%E2%80%90(fast.yml)) Wiki.
