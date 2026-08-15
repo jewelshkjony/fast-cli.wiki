@@ -1,7 +1,9 @@
 ## ⚠️ Prerequisites
-To start building AI2 extensions with FAST, ensure that [JDK](https://www.openlogic.com/openjdk-downloads) is installed on your system ([JDK 8](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html) or [JDK 11](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html) is recommended).<br>
-To verify the correct JDK version, run `java -version` in your preferred terminal. The output should look something like this:
+To start building AI2 extensions with FAST, ensure that [JDK](https://www.openlogic.com/openjdk-downloads) is installed on your system ([JDK 8](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html) or [JDK 11](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html) is recommended).
 
+> ⭐ [JDK 11](https://www.openlogic.com/openjdk-downloads?field_java_parent_version_target_id=189&field_architecture_target_id=185&field_java_package_target_id=188) is highly recommended for v7 and above.
+
+To verify the correct JDK version, run `java -version` in your preferred terminal. The output should look something like this:
 ```sh
 java version "1.8.0_391
 ```
