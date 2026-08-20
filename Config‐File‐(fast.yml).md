@@ -192,7 +192,7 @@ Here the `target-path` is a sub-directory under `$PROJECT_DIR/assets`. And the x
 * **
 Define packages to relocate them. This feature helps to resolve duplicate classes conflicts.
 
-`Required Premium` : `yes`
+`Required Premium` : `yes`, at least `120` days.
 
 Example:
 ```yaml
@@ -239,7 +239,7 @@ xtend: true
 * **
 Enable to obfuscate hardcoded string literals. Supported values (true/false/source)
 
-`Required Premium` : `yes`
+`Required Premium` : `yes`, at least `14` days.
 
 Example:
 ```yaml
@@ -252,7 +252,7 @@ fastguard: true
 * **
 If enabled, unused classes will be removed. [Accepts: boolean or array]
 
-`Require Premium` : `yes` 
+`Require Premium` : `yes`, at least `30` days.
 
 Example:
 ```yaml
@@ -319,7 +319,7 @@ desugar_deps: true
 * **
 Enable to run coreLibraryDesugaring task (beta).
 
-`Required Premium` : `yes`
+`Required Premium` : `yes`, at least `120` days.
 
 Example:
 ```yaml
