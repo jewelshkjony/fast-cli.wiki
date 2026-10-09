@@ -29,10 +29,21 @@ Define the compile Android SDK API level. If you're getting `android.jar` is not
 
 Example:
 ```yaml
-compile_sdk: 35
+compile_sdk: 36
 ```
 
-`Default Value` : `35`
+`Default Value` : `36`
+
+### target_platform
+* **
+Specify the target builder. Supported builders are: `AppInventor` `Kodular`, `Niotron`, `AndroidBuilder`. When targeting any builder, you'll be to use their provided classes APIs directly in your extension.
+
+Example:
+```yaml
+target_platform: kodular
+```
+
+`Default Vale` : `AppInventor`
 
 ### java_home
 * **
@@ -47,7 +58,7 @@ java_home: F:/MyFolder/Java/jdk-11
 
 ### default_args
 * **
-Define default arguments using space-separated values. This attribute is helpful when we need to write arguments with each build/sync command.
+Define default arguments using space-separated values. This attribute is helpful when we need to write arguments with each `build` / `sync` command.
 
 `Required Premium` : `yes`
 
