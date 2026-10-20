@@ -7,20 +7,24 @@
   ┣━ .vscode
   ┣━ aidl 1️⃣
   ┃    ┗━ <domain>
-  ┃        ┗━ <company>
-  ┃            ┗━ <example>
-  ┃                ┗━ <SourceName>.aidl 2️⃣
-  ┣━ assets 3️⃣ 
+  ┃       ┗━ <company>
+  ┃          ┗━ <example>
+  ┃             ┗━ <SourceFile.aidl>
+  ┣━ assets 2️⃣
+  ┣━ cpp 3️⃣
+  ┃   ┣━ <CMakeLists.txt>
+  ┃   ┗━ <SourceFile.cpp>
   ┣━ deps 4️⃣
   ┣━ out 5️⃣
   ┣━ src 6️⃣
   ┃    ┣━ <domain>
   ┃    ┃   ┗━ <company>
-  ┃    ┃       ┗━ <extensionname>
-  ┃    ┃           ┗━ <ExtensionName>.java 7️⃣  
-  ┃    ┃           ┗━ <RelevantSource>.kt
+  ┃    ┃     ┗━ <extensionname>
+  ┃    ┃        ┗━ <SourceFile>.java 7️⃣
+  ┃    ┃        ┗━ <SourceFile>.kt
+  ┃    ┃        ┗━ <SourceFile>.xtend
   ┃    ┣━ AndroidManifest.xml 8️⃣
-  ┃    ┗━ proguard-rules.pro 9️⃣ 
+  ┃    ┗━ proguard-rules.pro 9️⃣
   ┣━ .classpath
   ┣━ .gitignore
   ┣━ .project
@@ -31,13 +35,13 @@
 ## Explanation
 
 1. **`aidl` directory**
-   * This is the root/parent directory root for .aidl files.
+   * This is where you write AIDL sources.
 
-2. **`<SourceName>.aidl`**  
-   * This is your AIDL source file.
+2. **`assets` directory**  
+   * This is where you put extension's assets.
 
-3. **`assets` directory**  
-   * This is where you store all your extension's assets.
+3. **`cpp` directory**
+   * This is where you write C/C++ sources with the `CMakeLists.txt` file.
 
 4. **`deps` directory**  
    * This is where you keep your extension's dependencies (JAR, AAR).
@@ -46,10 +50,10 @@
    * This is where FAST-CLI generates output files (including extension).
 
 6. **`src` directory**
-   * This is where you put all the sources.
+   * This is where you write Java/Kotlin or Xtend sources.
 
-7. **`<Extension>.java`**  
-   * This is your extension's source file (Java/Kotlin).
+7. **`<SourceFile>`**  
+   * This is your extension's source file (Java/Kotlin or Xtend).
 
 8. **`AndroidManifest.xml`**  
    * This file defines all the Android manifest tags required by your extension.  
