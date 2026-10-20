@@ -1,7 +1,7 @@
 ## Project Tree
 
 ```
-<extension-name>
+<PROJECT_DIR>
   ┣━ .fast
   ┣━ .idea
   ┣━ .vscode
