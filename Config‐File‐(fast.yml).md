@@ -302,9 +302,9 @@ proguard: true
 
 ### desugar_sources
 * **
-Enable to desugar extension's source code. (Requires premium if JDK 11 or above)
+Enable to desugar extension's source code.
 
-`Required Premium` : `conditional`
+`Required Premium` : `no`
 
 Example:
 ```yaml
@@ -315,9 +315,9 @@ desugar_sources: true
 
 ### desugar_deps
 * **
-Enable to desugar runtime dependencies. (Requires premium if JDK 11 or above)
+Enable to desugar runtime dependencies.
 
-`Required Premium` : `conditional`
+`Required Premium` : `no`
 
 Example:
 ```yaml
@@ -328,7 +328,7 @@ desugar_deps: true
 
 ### desugar_core
 * **
-Enable to run coreLibraryDesugaring task (beta).
+Enable to run coreLibraryDesugaring task.
 
 `Required Premium` : `yes`, at least `120` days.
 
