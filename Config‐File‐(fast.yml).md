@@ -43,7 +43,7 @@ Example:
 target_platform: kodular
 ```
 
-`Default Vale` : `AppInventor`
+`Default Value` : `AppInventor`
 
 ### java_home
 * **
@@ -123,6 +123,20 @@ compile_time:
 - jar-library.jar
 ```
 
+### shared_deps
+* **
+Common libraries to include as-is without optimization at compile time. Packaged within the extension's AAR to avoid D8 duplicate class conflicts.
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+shared_deps:
+- groupId:artifactId:version
+- aar-library.aar:groupId:artifactId # Defining groupId and artifactId is recommended for local AARs
+- jar-library.jar:groupId:artifactId # Mandatory for local JARs
+```
+
 ### excludes
 * **
 Define dependencies to skip during resolve. [Remote and Classes]
@@ -141,6 +155,18 @@ Extension assets. [Should be present in assets directory]
 Example:
 ```yaml
 assets:
+- my-awesome-asset.anything
+```
+
+### app_assets
+Attach application assets. [Should be present in assets directory]
+
+`Required Premium` : `yes`
+
+Example:
+
+```yaml
+app_assets:
 - my-awesome-asset.anything
 ```
 
@@ -209,6 +235,38 @@ Example:
 ```yaml
 shader:
 - com.company.package.**
+```
+
+### override
+Define libraries to override them over provided libraries. [Remote and Local]
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+override:
+- groupId:artifactId:version
+- my-library.aar
+- provided-library.jar # Note: JAR library name should match the provided one. Include the updated library inside the `dependencies` attribute.
+```
+
+### jni_libs
+Attach JNI native libraries to bundle them with APK. [Should be present in assets directory within relative child directory]
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+jni_libs:
+- arm64-v8a/libhello-jni.so
+```
+
+### target_abis
+Specify Target ABIs for compiling/attaching native libraries. Defaults to all ABIs if not specified, or accepts only for the listed ABIs. Supported ABIs: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`
+
+Example:
+```yaml
+target_abis: arm64-v8a, x86_64
 ```
 
 ### kotlin
@@ -285,6 +343,16 @@ If enabled, extension will be optimized using R8.
 Example:
 ```yaml
 R8: true
+```
+
+`Default Value` : `false`
+
+### R8_fullMode
+Full mode does not automatically keep classes or members that are only referenced via reflection.
+
+Example:
+```yaml
+R8_fullMode: true
 ```
 
 `Default Value` : `false`
@@ -409,13 +477,13 @@ deannonate: true
 
 `Default Value` : `false`
 
-### filter_mit_classes
+### omit_provided_classes
 * **
-Enable to skip matching classes provided by AI2. This feature helps to resolve duplicate classes conflicts.
+Enable to remove platform provided classes from extension. This feature helps to resolve duplicate classes conflicts.
 
 Example:
 ```yaml
-filter_mit_classes: true
+omit_provided_classes: true
 ```
 
 `Default Value` : `false`
