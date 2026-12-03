@@ -12,6 +12,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - [Package Relocator](https://gradleup.com/shadow/configuration/relocation/) (Repackage classes).
 - [Minimizer](https://gradleup.com/shadow/configuration/minimizing/) (Strip unused classes).
 - [Xtend](https://eclipse.dev/Xtext/xtend/) Programming Language.
+- [Haxe](https://haxe.org/) Programming Language.
 - Modern Java (9-25) syntax.
 - [Attach AAR](https://github.com/mit-cml/appinventor-sources/pull/3555) Libraries.
 - Attach [Custom XML](https://github.com/mit-cml/appinventor-sources/pull/3292).
@@ -38,6 +39,8 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - Supports GitHub [Actions](https://github.com/features/actions) workflows.
 
 <kbd>💧 Cool features</kbd>
+- Inspect and print extension metadata with `check` command.
+- SHA-256 Checksum Generation.
 - Code suggestions on [VSCode](https://code.visualstudio.com/), [Eclipse](https://eclipseide.org/), [IntelliJ IDEA](https://www.jetbrains.com/idea/) & [Android Studio](https://developer.android.com/studio).
 - Declare manifest in AndroidManifest.xml.
 - Supports shorthand class names `(e.g: ...MyService)` in manifest.
