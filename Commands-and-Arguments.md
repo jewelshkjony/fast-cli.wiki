@@ -1,4 +1,4 @@
-From v7.0.0, **FAST** provides total **8** commands.
+From v8.2.0, **FAST** provides total **9** commands.
 
 ## 🗺️ Global Arguments
 These arguments are supported globally. It means you can pass these global arguments with all available commands.
@@ -6,7 +6,8 @@ These arguments are supported globally. It means you can pass these global argum
 | Argument | Description |
 --- | ---
 `-d` | Pass this argument to enable verbose logging. It enables debug compilation with the `build` command. Helpful for debugging the extension.
-`-dir` | You can change the current working directory with this argument. E.g. `-dir <absolute-path-of-directory>`. 
+`-dir` | You can change the current working directory with this argument. E.g. `-dir <absolute-path-of-directory>`.
+`-yml` | Pass to use this config for this build/sync. E.g. `-yml <kodular.yml>`
 `-minSdk` | Pass to override project's minimum Android SDK API.
 `-gradle` | Pass to use Gradle as dependency resolver.
 `-maven` | Pass to use Maven as dependency resolver.
@@ -21,6 +22,7 @@ These below commands are currently available.
 6. [jetify](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#jetify)
 7. [migrate](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#migrate)
 8. [upgrade](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#upgrade)
+9. [check](https://github.com/jewelshkjony/fast-cli/wiki/Commands-and-Arguments#check)
 
 # create
 This command is used to create a new FAST extension project.
@@ -177,3 +179,28 @@ Below arguments can be passed with this command:
 --- | ---
 `-f` | Pass to force download even no update is available. (Clean install)
 `-to` | Pass to download any specific version using version name.
+
+# check
+This command is used to inspect and print extension metadata (including SHA-256).
+
+Steps to run this command:
+1. Open the terminal.
+2. Run `fast check <file|url> [optional-args...]`
+3. Done.
+
+Below arguments can be passed:
+| Argument | Description |
+--- | ---
+`_t` | Community session token. Retrieve this from your browser's Developer Tools under Cookies (`_t`).
+
+If any other tags & values are required to download any file from internet, those can be passed. If the tag starts with underscore (_) so it can be passed as it is, otherwise add two underscore (__) before the tag.
+
+Example with local file:
+```bash
+fast check <absolute-path-file>
+```
+
+Example with URL:
+```bash
+fast check https://community.appinventor.mit.edu/uploads/short-url/ooiQWWvJXgghWXYT0kZTJTNyGLT.aix _t <your_session_token>
+```
