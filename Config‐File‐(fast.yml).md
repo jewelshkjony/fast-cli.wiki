@@ -455,17 +455,6 @@ shadow_blocks: true
 
 `Default Value` : `false`
 
-### auto_version
-* **
-Enable to increment the version number of each component during build.
-
-Example:
-```yaml
-auto_version: true
-```
-
-`Default Value` : `false`
-
 ### deannonate
 * **
 Enable to remove @annotations from the extension.
