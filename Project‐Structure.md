@@ -16,13 +16,25 @@
   ┃   ┗━ <SourceFile.cpp>
   ┣━ deps 4️⃣
   ┣━ out 5️⃣
-  ┣━ src 6️⃣
+  ┣━ res 6️⃣
+  ┃   ┣━ drawable
+  ┃   ┃  ┗━ shape_oval_normal.xml
+  ┃   ┃  ┗━ shape_rectangle_normal.xml
+  ┃   ┣━ layout
+  ┃   ┃  ┗━ bmb_simple_button.xml
+  ┃   ┃  ┗━ bmb_ham_button.xml
+  ┃   ┗━ values
+  ┃      ┗━ strings.xml
+  ┃      ┗━ styles.xml
+  ┃      ┗━ colors.xml
+  ┣━ src 7️⃣
   ┃    ┣━ <domain>
   ┃    ┃   ┗━ <company>
   ┃    ┃     ┗━ <extensionname>
-  ┃    ┃        ┗━ <SourceFile>.java 7️⃣
+  ┃    ┃        ┗━ <SourceFile>.java
   ┃    ┃        ┗━ <SourceFile>.kt
   ┃    ┃        ┗━ <SourceFile>.xtend
+  ┃    ┃        ┗━ <SourceFile>.hx
   ┃    ┣━ AndroidManifest.xml 8️⃣
   ┃    ┗━ proguard-rules.pro 9️⃣
   ┣━ .classpath
@@ -38,10 +50,10 @@
    * This is where you write AIDL sources.
 
 2. **`assets` directory**  
-   * This is where you put extension's assets.
+   * This is where you put extension's assets (including components icons and other assets).
 
 3. **`cpp` directory**
-   * This is where you write C/C++ sources with the `CMakeLists.txt` file.
+   * This is where you write C/C++ sources with the `CMakeLists.txt` file. Run `fast sync` to compile native sources.
 
 4. **`deps` directory**  
    * This is where you keep your extension's dependencies (JAR, AAR).
@@ -49,11 +61,11 @@
 5. **`out` directory**
    * This is where FAST-CLI generates output files (including extension).
 
-6. **`src` directory**
-   * This is where you write Java/Kotlin or Xtend sources.
+6. **`res` directory**
+   * This is where you put extension's resources. Run `fast sync` to compile resources.
 
-7. **`<SourceFile>`**  
-   * This is your extension's source file (Java/Kotlin or Xtend).
+7. **`src` directory**
+   * This is where you write Java/Kotlin/Xtend or Haxe sources.
 
 8. **`AndroidManifest.xml`**  
    * This file defines all the Android manifest tags required by your extension.  
