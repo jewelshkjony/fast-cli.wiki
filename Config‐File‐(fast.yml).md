@@ -304,6 +304,19 @@ xtend: true
 
 `Default Value` : `false`
 
+### scala
+* **
+If enabled, Scala Standard Library will be included with the extension.
+
+`Required Premium` : `yes`
+
+Example:
+```yaml
+scala: true
+```
+
+`Default Value` : `false`
+
 ### fastguard
 * **
 Enable to obfuscate hardcoded string literals. Supported values (true/false/source)
