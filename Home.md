@@ -13,6 +13,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - [Minimizer](https://gradleup.com/shadow/configuration/minimizing/) (Strip unused classes).
 - [Xtend](https://eclipse.dev/Xtext/xtend/) Programming Language.
 - [Haxe](https://haxe.org/) Programming Language.
+- [Scala](https://www.scala-lang.org/) Programming Language.
 - Modern Java (9-25) syntax.
 - [Attach AAR](https://github.com/mit-cml/appinventor-sources/pull/3555) Libraries.
 - Attach [Custom XML](https://github.com/mit-cml/appinventor-sources/pull/3292).
@@ -30,7 +31,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - Dynamic [ProGuard](https://github.com/Guardsquare/proguard) library.
 - Integration of [R8 Shrinker](https://developer.android.com/topic/performance/app-optimization/enable-app-optimization#overview).
 - Dynamic [Kotlin Compiler](https://kotlinlang.org/docs/command-line.html).
-- Seamless support for Java, Kotlin & Xtend languages.
+- Seamless support for Java, Kotlin, Xtend, Haxe & Scala languages.
 - Supports `AAR` as dependencies.
 - Supports for multi-components in extension.
 - Direct process helper classes without pre-compiling when JDK 8/11.
