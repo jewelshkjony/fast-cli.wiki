@@ -40,23 +40,14 @@ Now open the terminal and write `fast -v` to check the installed version.
 5. Copy the absolute path of the `Fast` folder.
 6. Edit the `.bashrc` or `.zshrc` and add below lines:
 
-From JDK 8 to 23:
-```.sh
-export FAST_HOME="<absolute path of the Fast folder>"
+    ```.sh
+    export FAST_HOME="<absolute path of the Fast folder>"
 
-fast() {
-    java -jar "$FAST_HOME/fast.jar" "$@"
-}
-```
+    fast() {
+        java -jar "$FAST_HOME/fast.jar" "$@"
+    }
+    ```
 
-From JDK 24 and above:
-```.sh
-export FAST_HOME="<absolute path of the Fast folder>"
-
-fast() {
-    java --enable-native-access=ALL-UNNAMED -jar "$FAST_HOME/fast.jar" "$@"
-}
-```
 7. Save it.
 8. You're done.<br>
 Now open the terminal and write `fast -v` to check the installed version.
@@ -67,34 +58,34 @@ Now open the terminal and write `fast -v` to check the installed version.
 1. Download and install the [MT Manager.apk](https://github.com/jewelshkjony/fast-cli/raw/refs/heads/main/resources/MT%20Manager-v2.14.5.apk)
 2. Download and install the latest [termux-app_vx.x.x+github-debug_arm64-v8a.apk](https://github.com/termux/termux-app/releases/latest) from here.
 3. Open Termux app and run below command and provide storage permission:
-```.sh
-termux-setup-storage
-```
+    ```.sh
+    termux-setup-storage
+    ```
 4. Run below command to download and upgrade required resources:
-```.sh
-pkg upgrade -y
-```
+    ```.sh
+    pkg upgrade -y
+    ```
 5. Add Termux as local storage in MT Manager.apk
 6. Run below command to install OpenJDK 17:
-```.sh
-pkg install openjdk-17 -y
-```
+    ```.sh
+    pkg install openjdk-17 -y
+    ```
 7. If you want to download and configure FAST-CLI automatically, so run below command otherwise skip step no# 7.<br>
 Once done, close the Termux app and open it again, then run `fast -v` to check the installed version of FAST-CLI.
-```.sh
-curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
-```
+    ```.sh
+    curl https://raw.githubusercontent.com/jewelshkjony/fast-cli/main/scripts/install/install.sh -fsSL | sh
+    ```
 8. If you've skipped step no# 7, so download the latest [fast.zip](https://github.com/jewelshkjony/fast-cli/releases/latest) from here.
 9. Open MT Manager and navigate to Termux Home directory. Then extract the downloaded `fast.zip` at `$HOME/Fast`.
 10. Open the `.bashrc` file with text editor. If this file is not exists so create a new `.bashrc` file and open it with text editor.
 11. Paste the below scripts to the `.bashrc` file and save it.
-```.sh
-export FAST_HOME="$HOME/Fast"
+    ```.sh
+    export FAST_HOME="$HOME/Fast"
 
-fast() {
-    java -jar "$FAST_HOME/fast.jar" "$@"
-}
-```
+    fast() {
+        java -jar "$FAST_HOME/fast.jar" "$@"
+    }
+    ```
 12. Now, open the Termux and run `fast -v` to check the installed version of FAST-CLI.
 13. You're done.<br>
 Enjoy the FAST-CLI on Android Termux.
