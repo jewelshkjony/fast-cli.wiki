@@ -14,7 +14,7 @@ With **FAST**, you no longer need to use any class level annotations except `@De
 - [Xtend](https://eclipse.dev/Xtext/xtend/) Programming Language.
 - [Haxe](https://haxe.org/) Programming Language.
 - [Scala](https://www.scala-lang.org/) Programming Language.
-- Modern Java (9-25) syntax.
+- Modern Java (9-28) syntax.
 - [Attach AAR](https://github.com/mit-cml/appinventor-sources/pull/3555) Libraries.
 - Attach [Custom XML](https://github.com/mit-cml/appinventor-sources/pull/3292).
 - Generates [Shadow blocks](https://github.com/jewelshkjony/fast-cli/blob/main/ReleaseNotes.md#whats-called-shadow-blocks%EF%B8%8F).
